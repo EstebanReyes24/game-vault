@@ -1,6 +1,75 @@
 {
-  "actualizado": "2026-11-29T10:52:34Z",
+  "actualizado": "2026-11-30T10:52:54Z",
   "borradores": [
+    {
+      "id": "2026-11-30-monster-hunter-wilds-switch-2-precarga-4-diciembre",
+      "fecha": "2026-11-30",
+      "titulo": "Monster Hunter Wilds llega a Switch 2 este viernes 4 de diciembre y ya se puede precargar",
+      "juego": "Monster Hunter Wilds",
+      "etiqueta": "#MonsterHunter",
+      "imagen": "",
+      "contenido": "La espera ya se cuenta en días: Monster Hunter Wilds aterriza en Nintendo Switch 2 este viernes 4 de diciembre, la fecha que Capcom confirmó en septiembre, y la precarga en la eShop ya está abierta. El juego incluso se coló entre lo más vendido de la tienda de Switch 2 durante el fin de semana, antes de salir.\n\nEsta versión no llega recortada en contenido: trae todas las actualizaciones gratuitas que ha recibido el juego en otras plataformas, incluida la zona social Grand Hub, el monstruo Lagiacrus y la colaboración con Final Fantasy XIV. Además tendrá juego cruzado completo con PC, PlayStation 5 y Xbox Series, y partidas locales inalámbricas de hasta cuatro cazadores. La edición estándar cuesta 39,99 dólares en la eShop y existe una Gold Edition de 79,99 dólares.\n\nCapcom también confirmó que la expansión Ascendance llegará a Switch 2 en 2027, así que quien empiece ahora tendrá tiempo de sobra para prepararse.\n\nEs una de las pruebas más exigentes que ha tenido la consola de Nintendo hasta ahora. ¿Lo van a jugar en Switch 2 o se quedan con la versión que ya tienen?",
+      "fuentes": [
+        {
+          "nombre": "Capcom (comunicado oficial)",
+          "url": "https://www.capcom.co.jp/ir/english/news/html/e260910.html"
+        },
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/09/monster-hunter-wilds-for-switch-2-launches-december-4"
+        },
+        {
+          "nombre": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-november-29-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-thief-dark-project-remastered-3-diciembre",
+      "fecha": "2026-11-30",
+      "titulo": "Thief: The Dark Project Remastered sale el 3 de diciembre con una campaña nueva",
+      "juego": "Thief: The Dark Project",
+      "etiqueta": "#Thief",
+      "imagen": "",
+      "contenido": "Uno de los padres del sigilo vuelve esta semana. Thief: The Dark Project Remastered, a cargo de Nightdive Studios y publicado por Atari, sale el miércoles 3 de diciembre en PC (Steam, GOG y Epic) y consolas, con ediciones físicas para PlayStation 5 y Nintendo Switch 2. En PC la edición estándar cuesta 29,99 dólares y la Deluxe, 34,99.\n\nEl paquete incluye el juego original de 1998 junto al contenido de Thief Gold, todo corriendo en el motor KEX de Nightdive, el mismo que ha usado en sus remasters de clásicos de PC. Suma selector de misiones, rueda de objetos, tres niveles de dificultad por misión y soporte para campañas personalizadas en PC.\n\nLo más llamativo es The Tarnished Mirror, una campaña narrativa totalmente nueva hecha por los creadores de la expansión fan Thief: The Black Parade. Se sitúa entre el primer Thief y Thief II: The Metal Age y añade facciones, escenarios nuevos y un toque de horror lovecraftiano.\n\nPara muchos jugadores jóvenes será la primera oportunidad de jugar a Garrett sin pelearse con parches. ¿Se animan a volver a las sombras?",
+      "fuentes": [
+        {
+          "nombre": "Atari (página oficial)",
+          "url": "https://atari.com/products/thief-the-dark-project-remastered"
+        },
+        {
+          "nombre": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/11/thief-the-dark-project-remastered-launches-december-3-with-pre-orders-up/"
+        },
+        {
+          "nombre": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-outer-worlds-2-side-effects-guaranteed-2-diciembre",
+      "fecha": "2026-11-30",
+      "titulo": "The Outer Worlds 2 estrena mañana su primera expansión, Side Effects Guaranteed",
+      "juego": "The Outer Worlds 2",
+      "etiqueta": "#TheOuterWorlds2",
+      "imagen": "",
+      "contenido": "Diciembre arranca con contenido nuevo para dos juegos de Xbox. El más esperado es Side Effects Guaranteed, la primera expansión de The Outer Worlds 2, que Obsidian lanza el miércoles 2 de diciembre en PC, PlayStation 5 y Xbox Series por 14,99 dólares. Viene incluida en la Premium Edition y en la Premium Upgrade Edition.\n\nSe trata de la primera de dos partes de la expansión: abre una región nueva llamada Elysium Valley y sube el límite de nivel, así que da motivos para retomar la partida a quien ya terminó la campaña principal.\n\nUn día antes, el 1 de diciembre, Minecraft Dungeons 2 recibe su DLC The Humblers Awaken, incluido en la Deluxe Edition y también a la venta por separado, junto con una actualización gratuita para todos los jugadores del juego base.\n\nAmbos lanzamientos los confirmaron las cuentas oficiales de cada juego. ¿Alguien sigue con su partida de The Outer Worlds 2 o esperaban justo esto para volver?",
+      "fuentes": [
+        {
+          "nombre": "The Outer Worlds (cuenta oficial)",
+          "url": "https://x.com/OuterWorlds/status/2120216712876593191"
+        },
+        {
+          "nombre": "Minecraft Dungeons (cuenta oficial)",
+          "url": "https://x.com/dungeonsgame/status/2122050456977281438"
+        },
+        {
+          "nombre": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/11/xbox-is-releasing-two-first-party-expansions-in-december-2026"
+        }
+      ]
+    },
     {
       "id": "2026-11-29-skate-adios-temporadas-tix-1-diciembre",
       "fecha": "2026-11-29",
@@ -689,71 +758,6 @@
         {
           "nombre": "Pure Xbox",
           "url": "https://www.purexbox.com/news/2026/11/xbox-announces-black-friday-sale-2026-reveals-nine-included-games"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-19-gta-vi-lanzamiento-99-metacritic",
-      "fecha": "2026-11-19",
-      "titulo": "GTA VI llega hoy a PS5 y Xbox Series con un 99 en Metacritic, récord histórico",
-      "juego": "Grand Theft Auto VI",
-      "etiqueta": "#GTAVI",
-      "imagen": "",
-      "contenido": "Después de más de una década de espera y varios retrasos, Grand Theft Auto VI ya está disponible desde hoy, 19 de noviembre, en PS5 y Xbox Series X|S. El juego se desbloquea a la medianoche según la región de cada cuenta, y Rockstar recomendó tener libres hasta 212 GB para la descarga. Por ahora no hay versión de PC anunciada.\n\nLas reseñas se publicaron ayer y el resultado es histórico: el juego tiene un 99 en Metacritic con más de 140 críticas, empatando con The Legend of Zelda: Ocarina of Time como el título mejor valorado de todos los tiempos. Medios como IGN y Game Informer le dieron un 10, y The Guardian y TechRadar la máxima puntuación.\n\nNo todo son aplausos, eso sí. Varios análisis señalan un combate algo torpe, una rueda de armas incómoda, misiones a veces demasiado guiadas y un arranque lento. También pesa el rendimiento: en consolas el objetivo es de 30 cuadros por segundo, algo que a muchos jugadores les sabrá a poco.\n\nLa historia sigue a Jason Duval y Lucía Caminos en Vice City, dentro del estado ficticio de Leonida. ¿Ya lo están jugando o van a esperar a que baje el ruido?",
-      "fuentes": [
-        {
-          "nombre": "The National",
-          "url": "https://www.thenationalnews.com/arts-culture/pop-culture/2026/11/18/gta-6-reviews-metacritic/"
-        },
-        {
-          "nombre": "GamesRadar+",
-          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-metacritic-score-makes-it-the-highest-rated-game-of-all-time-matching-the-og-zelda-ocarina-of-time/"
-        },
-        {
-          "nombre": "TechRadar",
-          "url": "https://www.techradar.com/live/news/gta-6-review-embargo-roundup-reaction-ask-me-anything-launch-live"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-19-wow-forever-15-millones-personajes-record-semanal",
-      "fecha": "2026-11-19",
-      "titulo": "WoW Forever supera los 15 millones de personajes y logra su mejor cifra semanal en 15 años",
-      "juego": "World of Warcraft",
-      "etiqueta": "#WoWForever",
-      "imagen": "",
-      "contenido": "World of Warcraft: Forever sigue rompiendo marcas. Tras confirmar a principios de mes que fue el mayor lanzamiento en la historia del MMO, Blizzard compartió ahora las estadísticas de su primera semana: unos 15,16 millones de personajes creados, casi 1.500 millones de misiones completadas y cerca de 197 millones de muertes de jugadores.\n\nLo más llamativo lo dijo Holly Longdale, productora ejecutiva de World of Warcraft: la cantidad de gente que juega cada semana está en su punto más alto de los últimos 15 años, un nivel que no se veía desde la época de Cataclysm. Blizzard, eso sí, no ha dado un número exacto de suscriptores ni de jugadores únicos, así que conviene no confundir personajes creados con personas.\n\nLa próxima fecha marcada es el 10 de diciembre, cuando abren las primeras bandas de nivel 60: Barrow Deeps para 10 jugadores, Hyjal Summit para 20 y la Guarida de Onyxia para 40. Como dato curioso, el jefe que más jugadores ha derrotado es el archimago Arugal, de Castillo de Colmillo Oscuro.\n\nEn plena semana de GTA VI, que un MMO de más de 20 años esté en su mejor momento en década y media dice mucho de la nostalgia bien hecha.",
-      "fuentes": [
-        {
-          "nombre": "Kotaku en Español",
-          "url": "https://es.kotaku.com/world-of-warcraft-alcanza-su-mayor-cantidad-de-jugadores-en-15-anos-gracias-a-forever-2000057611"
-        },
-        {
-          "nombre": "Inven Global",
-          "url": "https://www.invenglobal.com/articles/28811/over-1516-million-characters-created-in-wow-forever-as-weekly-active-players-hit-15-year-high"
-        },
-        {
-          "nombre": "GamesRadar+",
-          "url": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-has-more-people-playing-weekly-than-blizzard-has-seen-in-15-years-lead-says-as-the-new-mmo-reaches-15-million-players/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-19-coral-island-switch-2-7-diciembre-kids-grow-up",
-      "fecha": "2026-11-19",
-      "titulo": "Coral Island llega a Switch 2 el 7 de diciembre junto a su actualización gratuita 1.4",
-      "juego": "Coral Island",
-      "etiqueta": "#CoralIsland",
-      "imagen": "",
-      "contenido": "Coral Island, el simulador de granja y vida isleña de Stairway Games, ya tiene fecha en Nintendo Switch 2: llegará el 7 de diciembre de 2026 de la mano de Balor Games. La versión incluye multijugador de hasta cuatro personas con juego cruzado entre plataformas compatibles. Por ahora no se ha confirmado el precio.\n\nEse mismo día sale la actualización gratuita 1.4, llamada Kids Grow Up. Su gran novedad es que los hijos del jugador ya no se quedan bebés para siempre: pasan por cuatro etapas, de bebé a adolescente, con escenas, hitos e intereses propios como la música, los deportes, la repostería o los videojuegos, que van definiendo su personalidad. Las parejas también participan más en la crianza, y varios niños del pueblo crecen hasta la adolescencia.\n\nEl parche suma además ropa y accesorios nuevos, mejoras de interfaz y de iluminación, y otros ajustes de calidad de vida. Coral Island salió completo en 2023 en PC, PS5 y Xbox Series tras su acceso anticipado, y se ha ganado un lugar como una de las alternativas más sólidas a Stardew Valley.",
-      "fuentes": [
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/11/coral-island-for-switch-2-launches-december-7-alongside-version-1-4-update"
-        },
-        {
-          "nombre": "Nintendo Everything",
-          "url": "https://nintendoeverything.com/coral-island-gets-nintendo-switch-2-release-date-1-4-kids-grow-up-update/"
         }
       ]
     }
