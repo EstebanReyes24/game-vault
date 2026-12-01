@@ -1,6 +1,105 @@
 {
-  "actualizado": "2026-11-30T10:52:54Z",
+  "actualizado": "2026-12-01T10:47:16Z",
   "borradores": [
+    {
+      "id": "2026-12-01-steam-next-fest-febrero-2027-cancelado",
+      "fecha": "2026-12-01",
+      "titulo": "Valve cancela el Steam Next Fest de febrero de 2027 por el atasco en las revisiones",
+      "juego": "Counter-Strike 2",
+      "etiqueta": "#SteamNextFest",
+      "imagen": "",
+      "contenido": "El Steam Next Fest de febrero no va. Valve anunció en el blog oficial de Steamworks que suspende la edición prevista del 22 de febrero al 1 de marzo de 2027 y que no habrá un evento que la sustituya. El próximo festival de demos será del 14 al 21 de junio de 2027.\n\nLa compañía explicó que la avalancha de juegos, demos y DLC que llega a la tienda ha desbordado su proceso de revisión, que también tiene que replantear cómo se muestran los títulos durante el festival y que la llegada masiva de nuevos desarrolladores por Steam Direct está alargando la incorporación. Los estudios inscritos quedan dados de baja automáticamente y pueden apuntarse a junio, aunque los juegos que salgan antes de esa fecha ya no podrán participar, porque el Next Fest es solo para títulos sin lanzar.\n\nComo solución, Valve promete contratar más personal de revisión, crear herramientas internas y ajustar el envío de builds para que pasen al primer intento. Para los jugadores, habrá recomendaciones personalizadas desde el primer día del festival y mejores formas de explorar por género y temática.\n\nPara muchos indies, el Next Fest es la vitrina más importante del año, así que este parón les cambia los planes de lanzamiento. ¿Ustedes suelen probar demos durante el festival?",
+      "fuentes": [
+        {
+          "nombre": "Steamworks (blog oficial de Valve)",
+          "url": "https://store.steampowered.com/news/group/4145017/view/696530069632320391"
+        },
+        {
+          "nombre": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29293/valve-cancels-february-2027-steam-next-fest"
+        },
+        {
+          "nombre": "Beebom",
+          "url": "https://beebom.com/valve-cancels-steam-next-fest-february-2027-edition/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-gta-vi-parche-930-087-001",
+      "fecha": "2026-12-01",
+      "titulo": "GTA VI recibe su segundo parche: arregla misiones bloqueadas, cuelgues y el clima",
+      "juego": "Grand Theft Auto VI",
+      "etiqueta": "#GTAVI",
+      "imagen": "",
+      "contenido": "Rockstar publicó el 30 de noviembre la actualización 930.087.001 de Grand Theft Auto VI, el segundo parche desde el lanzamiento y bastante más grande que el de la semana pasada. En Xbox Series X|S pesa unos 2,3 GB y en PlayStation 5 algo más de 1,1 GB; en PS5 se fue liberando por tandas a lo largo del día.\n\nLas notas oficiales se enfocan en lo que más estaba molestando: bloqueos de progreso en misiones de todos los capítulos, más correcciones de cuelgues y pantallas negras, avisos de autoguardado erróneos y un clima que se quedaba trabado o cambiaba demasiado a menudo. También corrige que la hora del juego se congelara en el capítulo 2, marcadores de misión que desaparecían, fallos de audio y de GPS, problemas con los intereses de BuckMe y contenido de la Ultimate Edition que no aparecía. En Xbox Series X|S arregla una caída de rendimiento al reanudar la partida.\n\nSi la misión del camión de catering les salía repetida, se recomienda reiniciar el juego tras instalar el parche. ¿Ya les tocó alguno de estos errores en su partida?",
+      "fuentes": [
+        {
+          "nombre": "Rockstar Games Support (notas oficiales)",
+          "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        },
+        {
+          "nombre": "PlayDay",
+          "url": "https://playday.one/2026/11/30/gta-6-november-30-update-patch-notes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-jurassic-world-evolution-3-sanctuary-8-diciembre",
+      "fecha": "2026-12-01",
+      "titulo": "Jurassic World Evolution 3 anuncia Sanctuary Expansion para el 8 de diciembre",
+      "juego": "Jurassic World Evolution 3",
+      "etiqueta": "#JurassicWorld",
+      "imagen": "",
+      "contenido": "Frontier Developments anunció Sanctuary Expansion, un nuevo DLC de Jurassic World Evolution 3 que sale el 8 de diciembre en PC, PlayStation 5 y Xbox Series X|S.\n\nLa expansión trae una campaña independiente repartida en tres lugares, Indonesia, Surinam y Kenia, y estrena un bioma de sabana africana. Suma ocho especies nuevas, entre ellas Rugops, Sarcosuchus, Helicoprion, Archelon y una variante adulta del Spinosaurus, y recupera a personajes conocidos como Cabot Finch y Kira Chang. La novedad jugable más grande es un sistema de rescate, rehabilitación e intercambio de animales que también se puede usar en el modo libre.\n\nCompletan el paquete nuevos mapas, muros de laguna natural, zonas de anidación marina, cientos de piezas de decoración, más de 30 planos prediseñados y aspectos nuevos para vehículos. Frontier no ha detallado el precio en el anuncio, pero el DLC ya tiene su página en Steam.\n\nEs un giro interesante: en vez de solo construir atracciones, la expansión empuja hacia el lado de conservación. ¿Les llama más gestionar un santuario que un parque?",
+      "fuentes": [
+        {
+          "nombre": "Jurassic World Evolution (web oficial)",
+          "url": "https://www.jurassicworldevolution.com/3/dlc/sanctuary-expansion"
+        },
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-phantom-blade-zero-nuevo-contenido-un-mes",
+      "fecha": "2026-12-01",
+      "titulo": "Phantom Blade Zero cumple un mes y S-GAME confirma que ya prepara contenido nuevo",
+      "juego": "Phantom Blade Zero",
+      "etiqueta": "#PhantomBladeZero",
+      "imagen": "",
+      "contenido": "S-GAME celebró el primer mes de Phantom Blade Zero con un mensaje a los jugadores en el que confirma que ya hay nuevo contenido jugable en desarrollo. No dio fechas ni detalles de qué será, pero sí dejó claro que la historia de Phantom Blade va a continuar.\n\nEl estudio aprovechó para compartir cifras. El juego, que salió el 29 de octubre en PlayStation 5 y PC, superó los cuatro millones de ventas en sus primeras 72 horas y llegó a un pico de 830.000 jugadores simultáneos en Steam, donde todavía supera los 100.000 diarios. Las reseñas en Steam pasan de 250.000 y subieron de un 79 % positivo en el lanzamiento a un 95 %. Según S-GAME, casi la mitad de los jugadores ya lo terminó, algo poco común en un juego de más de 30 horas.\n\nLa edición física para PS5 sigue prevista para 2027. Para un estudio chino que debutaba en el gran escenario, son números que lo ponen en la conversación del año. ¿Lo jugaron o lo tienen pendiente?",
+      "fuentes": [
+        {
+          "nombre": "Phantom Blade Zero (cuenta oficial de S-GAME)",
+          "url": "https://twitter.com/pbzero_official/status/2127459391305842811"
+        },
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-devolver-direct-volvys-game-factory-3-diciembre",
+      "fecha": "2026-12-01",
+      "titulo": "Devolver Digital confirma un nuevo Devolver Direct para el 3 de diciembre",
+      "juego": "Cult of the Lamb",
+      "etiqueta": "#DevolverDirect",
+      "imagen": "",
+      "contenido": "Devolver Digital anunció su próxima presentación, Devolver Direct: Volvy's Game Factory, para este jueves 3 de diciembre a las 2:00 p. m. hora del Pacífico (6:00 p. m. en La Paz y Santo Domingo). Se podrá ver en YouTube y Twitch y arrancará justo después del PC Gaming Show: Most Wanted, que promete tráileres, anuncios y vistazos a más de 70 juegos.\n\nComo es costumbre, la editora no ha adelantado qué juegos mostrará y acompañó el anuncio con un teaser en su estilo absurdo de siempre. Sus Directs suelen mezclar humor con anuncios reales y lanzamientos sorpresa, así que conviene estar atentos.\n\nEntre los dos eventos, el jueves se perfila como una buena tarde para quienes siguen el mundo indie y de PC. ¿Qué esperan ver de Devolver esta vez?",
+      "fuentes": [
+        {
+          "nombre": "Devolver Digital (cuenta oficial)",
+          "url": "https://twitter.com/devolverdigital/status/2127433451410169866"
+        },
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3"
+        }
+      ]
+    },
     {
       "id": "2026-11-30-monster-hunter-wilds-switch-2-precarga-4-diciembre",
       "fecha": "2026-11-30",
@@ -720,44 +819,6 @@
         {
           "nombre": "Gamereactor",
           "url": "https://www.gamereactor.eu/deltarune-chapter-6-structurally-complete-toby-fox/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-20-psn-caida-horas-antes-gta-vi",
-      "fecha": "2026-11-20",
-      "titulo": "PlayStation Network se cayó horas antes del estreno de GTA VI",
-      "juego": "Grand Theft Auto VI",
-      "etiqueta": "#PSN",
-      "imagen": "",
-      "contenido": "La víspera del lanzamiento más esperado de la década, PlayStation Network tuvo una caída que dejó a miles de jugadores sin poder iniciar sesión. El miércoles 18 de noviembre, poco después de la 1 de la tarde (hora del este de EE. UU.), Downdetector empezó a acumular reportes que pasaron de 4.000 en cuestión de hora y media. Hubo fallos al conectarse, errores de servidor y problemas para descargar juegos y actualizaciones.\n\nLa página de estado de Sony avisó que los usuarios podían tener dificultades para abrir juegos, aplicaciones y funciones en línea, y hacia las 3:15 de la tarde ya marcaba todos los servicios funcionando con normalidad. La compañía no ha explicado qué provocó el problema, ni lo ha relacionado oficialmente con GTA VI.\n\nEl susto llegó justo cuando millones de personas estaban precargando el juego de Rockstar, que se desbloqueó a medianoche en PS5 y Xbox Series X|S. Sobre ventas, ni Rockstar ni Take-Two han dado cifras oficiales todavía; lo que circula son estimaciones de firmas externas como Sensor Tower, así que conviene tomarlas con calma hasta que hable la editora.\n\n¿A alguien le tocó quedarse sin conexión justo esa noche?",
-      "fuentes": [
-        {
-          "nombre": "Newsweek",
-          "url": "https://newsweek.com/playstation-users-report-access-issues-hours-before-gta-vi-launch-12736310"
-        },
-        {
-          "nombre": "The Daily Beast",
-          "url": "https://www.thedailybeast.com/gamers-revolt-as-playstation-outage-hits-hours-before-gta-6-release"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-20-xbox-black-friday-2026-hasta-80",
-      "fecha": "2026-11-20",
-      "titulo": "Arranca el Black Friday de Xbox con más de 2.000 juegos rebajados hasta un 80 %",
-      "juego": "Gears of War: E-Day",
-      "etiqueta": "#BlackFriday",
-      "imagen": "",
-      "contenido": "Xbox ya tiene en marcha su rebaja de Black Friday, que la propia Microsoft describe como la más grande del año. La oferta empezó el 19 de noviembre e incluye más de 2.000 juegos para Xbox y PC con descuentos de hasta el 80 %, además de rebajas en accesorios.\n\nEntre los títulos confirmados están Final Fantasy VII Remake Intergrade con un 80 % de descuento, NBA 2K27 con un 55 % y Madden NFL 27 a mitad de precio. También bajan las ediciones premium de juegos recientes de la casa: Gears of War: E-Day (30 %), Forza Horizon 6 (25 %) y Halo: Campaign Evolved (20 %), junto con Grounded 2, Crimson Desert y The Blood of Dawnwalker, todos con un 20 %.\n\nLa rebaja coincide con las de Nintendo y PlayStation, así que es buen momento para comparar antes de comprar. Si tienen Game Pass, revisen primero si el juego que quieren ya está en el catálogo o tiene descuento extra para miembros.\n\n¿Qué juego tienen en la mira esta semana?",
-      "fuentes": [
-        {
-          "nombre": "Xbox Wire",
-          "url": "https://news.xbox.com/en-us/2026/11/16/xbox-black-friday-sale-2026/"
-        },
-        {
-          "nombre": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/11/xbox-announces-black-friday-sale-2026-reveals-nine-included-games"
         }
       ]
     }
