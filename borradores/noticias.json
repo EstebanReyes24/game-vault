@@ -1,6 +1,82 @@
 {
-  "actualizado": "2026-12-01T10:47:16Z",
+  "actualizado": "2026-12-02T10:46:55Z",
   "borradores": [
+    {
+      "id": "2026-12-02-kirby-world-beyond-4-marzo-2027",
+      "fecha": "2026-12-02",
+      "titulo": "Kirby and the World Beyond sale el 4 de marzo de 2027 en Switch 2 con Joy-Con rosados",
+      "juego": "Kirby and the World Beyond",
+      "etiqueta": "#Kirby",
+      "imagen": "",
+      "contenido": "Nintendo ya le puso fecha a la próxima gran aventura de Kirby: Kirby and the World Beyond llegará el 4 de marzo de 2027, en exclusiva para Nintendo Switch 2. El anuncio vino acompañado de un nuevo tráiler de casi tres minutos y la apertura de las reservas.\n\nEl juego, desarrollado por HAL Laboratory, arranca cuando Kirby atraviesa un enorme muro que rodeaba su mundo tranquilo y descubre que lo que hay al otro lado no es tan pacífico. Una fuerza maligna intenta drenar la Energía Estelar del planeta, y Kirby contará con la ayuda de Thelecia, una chica con poderes misteriosos. El tráiler muestra habilidades de copia nuevas, como una roca gigante, un bombero que dispara proyectiles y una rueda giratoria, además de versiones potenciadas con Energía Estelar, como una espada enorme.\n\nEn Estados Unidos costará 69.99 dólares en digital y 79.99 en físico, aunque la versión física llega como tarjeta de descarga (game-key card) y no con el juego completo en el cartucho. El mismo día saldrán unos Joy-Con 2 edición Kirby, de color rosado y con motivos de estrellas.\n\nTras Forgotten Land, Kirby apuesta por un mundo más abierto y explorable. ¿Les convence el salto o prefieren el Kirby de niveles clásicos?",
+      "fuentes": [
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027"
+        },
+        {
+          "nombre": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/01/kirby-and-the-world-beyond-launches-in-march-alongside-adorable-new-pink-joy-con-for"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-metro-2039-gold-4-febrero",
+      "fecha": "2026-12-02",
+      "titulo": "Metro 2039 ya es gold y confirma su estreno del 4 de febrero de 2027",
+      "juego": "Metro 2039",
+      "etiqueta": "#Metro2039",
+      "imagen": "",
+      "contenido": "4A Games anunció que Metro 2039 ya está gold en todas sus plataformas, es decir, que la versión final del juego está terminada y lista para fabricarse. Con esto, el estreno del 4 de febrero de 2027 en PS5, Xbox Series X|S y PC queda prácticamente blindado. El estudio se despidió con un sencillo \"nos vemos en los túneles\".\n\nEsta nueva entrega cambia de protagonista: en lugar de Artyom controlaremos a El Forastero, un personaje que regresa al metro de Moscú sin una razón clara y que se enfrenta al régimen del Novoreich, liderado por Hunter, un antiguo Ranger Espartano. Vuelven la personalización de armas, con planos nuevos para jugar más en sigilo o a lo bruto, y el sistema de karma, aunque funcionará distinto que en juegos anteriores.\n\nEn consolas, 4A apunta a 60 fps con trazado de rayos en el modo rendimiento de PS5, PS5 Pro y Xbox Series X. Los requisitos de PC todavía no se han revelado, y ya hay una expansión de historia prevista para más adelante en 2027.\n\nQue un juego llegue gold con dos meses de margen es buena señal en una época de retrasos constantes, sobre todo en un febrero tan cargado de lanzamientos.",
+      "fuentes": [
+        {
+          "nombre": "GamingBolt",
+          "url": "https://gamingbolt.com/metro-2039-has-gone-gold-well-see-you-in-the-tunnels"
+        },
+        {
+          "nombre": "Gaming Trend",
+          "url": "https://gamingtrend.com/news/metro-2039-goes-gold/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-helldivers-2-helldrivers-essential-warbond",
+      "fecha": "2026-12-02",
+      "titulo": "Helldivers 2 estrena el 8 de diciembre Helldrivers, su primer bono de guerra 'Essential'",
+      "juego": "Helldivers 2",
+      "etiqueta": "#Helldivers2",
+      "imagen": "",
+      "contenido": "Arrowhead presentó Helldrivers, un nuevo bono de guerra para Helldivers 2 que llegará el 8 de diciembre y estrena un formato más pequeño y barato llamado Essential. Tendrá dos páginas de recompensas en lugar de las tres habituales y costará 700 Supercréditos, frente a los 1,000 de un bono Premium.\n\nEl contenido gira alrededor de los vehículos: incluye tres potenciadores de apoyo con variantes del FRV (una con artillero, otra con lanzallamas y otra de suministros) que funcionan como un reabastecimiento y ponen el vehículo a disposición de todo el escuadrón sin gastar una estratagema. También trae el LAS-22 Shear, un láser que suelta una explosión potente cuando se sobrecalienta; la granada BE-3 Hive, que libera un enjambre de minimisiles guiados, dos armaduras con una pasiva de resistencia a impactos, fuego y heridas, y dos capas con sus tarjetas de jugador.\n\nEl estudio aclaró que, por ahora, el formato Essential es una prueba puntual y que los bonos Premium y Legendary seguirán saliendo con normalidad. Arrowhead está pidiendo opiniones a la comunidad antes de decidir si repite.\n\n¿Prefieren bonos más pequeños y baratos o los de siempre?",
+      "fuentes": [
+        {
+          "nombre": "Steam (Arrowhead)",
+          "url": "https://store.steampowered.com/news/app/553850/view/708915602349099861"
+        },
+        {
+          "nombre": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/news/helldivers-2-reveals-helldrivers-essential-warbond-launching-december-8/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-game-pass-diciembre-outer-worlds-2-precinct",
+      "fecha": "2026-12-02",
+      "titulo": "Game Pass en diciembre: The Outer Worlds 2 llega a Premium, The Precinct y Schedule I",
+      "juego": "The Outer Worlds 2",
+      "etiqueta": "#GamePass",
+      "imagen": "",
+      "contenido": "Xbox anunció la primera tanda de juegos de Game Pass para diciembre: 14 títulos entre el 1 y el 17 del mes. El más llamativo es The Outer Worlds 2, que desde el 2 de diciembre se suma también al nivel Premium (en Ultimate y PC Game Pass ya estaba desde su estreno).\n\nOtros nombres a destacar son The Outlast Trials (1 de diciembre), The Precinct y The Grinch 2: Saving Christmas (8 de diciembre), el fenómeno indie Schedule I (10 de diciembre) y Doki Doki Literature Club Plus! (15 de diciembre). Llegan de estreno a Ultimate y PC Game Pass Hela: of Mice & Magic, FreeStyle Football 2, A Game About Digging A Hole Together y el acceso anticipado de There Are No Ghosts at the Grand (9 de diciembre, solo PC). Además, el 17 de diciembre se añaden seis expansiones de Bethesda, entre ellas Shattered Space de Starfield y Mooncrash de Prey.\n\nTambién hay salidas: el 15 de diciembre se van seis juegos, como For The King II y Lost Records: Bloom & Rage, y el 31 se despiden otros siete, entre ellos Final Fantasy, Legend of Mana, Trials of Mana y Visions of Mana. Si tenían alguno pendiente, este es el momento.",
+      "fuentes": [
+        {
+          "nombre": "Pure Xbox",
+          "url": "https://www.purexbox.com/guides/xbox-game-pass-all-games-coming-soon-in-december-2026"
+        },
+        {
+          "nombre": "Gaming Route (vía Xbox Wire)",
+          "url": "https://gamingroute.com/xbox-game-pass-december-2026/"
+        }
+      ]
+    },
     {
       "id": "2026-12-01-steam-next-fest-febrero-2027-cancelado",
       "fecha": "2026-12-01",
@@ -754,71 +830,6 @@
         {
           "nombre": "MobileSyrup",
           "url": "https://mobilesyrup.com/2026/11/19/ubisoft-genai-subsidiary-motherbrain-canadian-layoffs/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-gta-vi-3790-millones-primer-dia",
-      "fecha": "2026-11-21",
-      "titulo": "GTA VI factura 3.790 millones de dólares en su primer día, según Rockstar",
-      "juego": "Grand Theft Auto VI",
-      "etiqueta": "#GTAVI",
-      "imagen": "",
-      "contenido": "Ya hay cifras oficiales del estreno de GTA VI. Rockstar y Take-Two anunciaron este 20 de noviembre que el juego generó unos 3.790 millones de dólares en ventas al público durante su primer día, contando hasta el cierre del 19 de noviembre, cuando salió en PS5 y Xbox Series X|S. Además, aseguran que se vendieron 32,5 millones de copias antes del lanzamiento, un récord para cualquier plataforma.\n\nLa compañía lo presenta como \"el lanzamiento de entretenimiento más grande de la historia\", por encima de cualquier juego o película. Para ponerlo en perspectiva: GTA V, que salió en 2013, rondó los 800 millones de dólares en sus primeras 24 horas, así que su sucesor multiplica esa cifra por más de cuatro. El comunicado también recuerda que GTA V ya va por casi 235 millones de unidades y que la saga completa se acerca a los 480 millones.\n\nUn detalle importante: se trata de ventas al detalle estimadas por la propia empresa, no de ingresos netos de Take-Two, y el anuncio no desglosa cuántas copias se vendieron solo el día del estreno. Aun así, el dato confirma lo que muchos esperaban: GTA VI no es solo el juego del año, sino un fenómeno que redefine lo que puede lograr un lanzamiento. ¿Ya lo están jugando o esperan la versión de PC?",
-      "fuentes": [
-        {
-          "nombre": "KeenGamer",
-          "url": "https://www.keengamer.com/articles/news/gta-6-sells-32-5-million-pre-order-copies-makes-3-79-billion-on-day-one/"
-        },
-        {
-          "nombre": "Men's Journal",
-          "url": "https://www.mensjournal.com/news/gta-6-3-79-billion-day-one-sales-rockstar"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-steam-machine-512gb-venta-libre-2tb-lista-cerrada",
-      "fecha": "2026-11-21",
-      "titulo": "Steam Machine: el modelo de 512 GB ya se vende sin reserva y Valve cierra la lista del de 2 TB",
-      "juego": "Counter-Strike 2",
-      "etiqueta": "#SteamMachine",
-      "imagen": "",
-      "contenido": "Valve cambió la forma de vender su Steam Machine. Según su anuncio oficial en Steam, ya atendió a todas las personas que tenían reserva del modelo de 512 GB, así que ahora cualquiera puede añadirlo al carrito y comprarlo directamente mientras haya existencias. Cuando se agote, aparecerá como sin stock y no se abrirá otra lista de espera.\n\nEl modelo de 2 TB es otra historia. Valve ya envió las invitaciones de compra a quienes tenían reserva, pero la demanda sigue por encima de la producción, por lo que cerró la lista de espera a nuevos interesados. Quienes ya estaban apuntados conservan su lugar, aunque la empresa advierte que eso no garantiza una unidad. También pueden pasarse al modelo de 512 GB, pero perderían su puesto en la fila.\n\nLa razón, según Valve, son los problemas de suministro de componentes y unos costos de memoria y almacenamiento que siguen subiendo \"a niveles sin precedentes\". Por eso no sabe cuántas unidades más podrá fabricar ni a qué precio, y espera dar más detalles en enero. Recordemos que la consola-PC de Valve arrancó en 1.049 dólares. ¿La compraron o siguen esperando?",
-      "fuentes": [
-        {
-          "nombre": "GamingOnLinux",
-          "url": "https://www.gamingonlinux.com/2026/11/while-stock-lasts-you-can-now-just-buy-a-512gb-steam-machine/"
-        },
-        {
-          "nombre": "Notebookcheck",
-          "url": "https://notebookcheck.net/Steam-Machine-512GB-can-now-be-purchased-directly-as-Valve-closes-waitlist-for-the-2TB-model.1454763.0.html"
-        },
-        {
-          "nombre": "Valve (Steam)",
-          "url": "https://steamcommunity.com/groups/steam_hardware/announcements/detail/687522235410285039"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-deltarune-capitulo-6-completo-capitulo-7-empieza",
-      "fecha": "2026-11-21",
-      "titulo": "Deltarune: el capítulo 6 ya se puede jugar de principio a fin y arranca el capítulo 7",
-      "juego": "Deltarune",
-      "etiqueta": "#Deltarune",
-      "imagen": "",
-      "contenido": "Toby Fox volvió con buenas noticias para la comunidad de Deltarune. En su boletín de otoño, el creador de Undertale explicó que el capítulo 6 ya es un borrador estructuralmente completo que se puede jugar de inicio a fin: todos los mapas, eventos y combates están hechos, y la localización y las primeras pruebas ya deberían haber comenzado.\n\nEso sí, no hay que esperarlo mañana. Fox reconoce que algunas escenas importantes y varios detalles todavía están poco pulidos, y que las pruebas completas tendrán que esperar a que se corrijan. Describe esta entrega como un capítulo bastante corto y deja claro que no piensa apresurarlo. Tampoco dio una fecha de lanzamiento.\n\nAl mismo tiempo, el equipo que terminó su parte del capítulo 6 ya pasó a trabajar en el capítulo 7, cuyo desarrollo, según Fox, \"apenas acaba de empezar\". Incluso le leyó al equipo los eventos y diálogos de ese capítulo, pero se detuvo justo en un momento clave para guardarse el resto. Los capítulos 1 al 5 ya están disponibles en Switch, Switch 2, PS5 y PC. ¿Cuál es su teoría para el final?",
-      "fuentes": [
-        {
-          "nombre": "Nintendo Everything",
-          "url": "https://nintendoeverything.com/toby-fox-shares-status-update-on-chapter-6-and-first-report-on-chapter-7/"
-        },
-        {
-          "nombre": "Final Weapon",
-          "url": "https://finalweapon.net/2026/11/19/toby-fox-deltarune-chapter-6-7-progress-updates/"
-        },
-        {
-          "nombre": "Gamereactor",
-          "url": "https://www.gamereactor.eu/deltarune-chapter-6-structurally-complete-toby-fox/"
         }
       ]
     }
