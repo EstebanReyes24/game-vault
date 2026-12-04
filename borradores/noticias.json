@@ -1,6 +1,94 @@
 {
-  "actualizado": "2026-12-03T10:47:12Z",
+  "actualizado": "2026-12-04T10:46:39Z",
   "borradores": [
+    {
+      "id": "2026-12-04-halo-methodical-games-activision-raleigh",
+      "fecha": "2026-12-04",
+      "titulo": "Activision confía el próximo Halo a Methodical Games, un estudio nuevo en Raleigh",
+      "juego": "Halo: Campaign Evolved",
+      "etiqueta": "#Halo",
+      "imagen": "",
+      "contenido": "Ya sabemos quién hará el siguiente Halo. Activision anunció que Methodical Games, un estudio ubicado en Raleigh, Carolina del Norte, será el equipo dedicado a desarrollar la próxima entrega de la saga. Al frente estará Frank Gigliotti, un veterano con casi tres décadas en la industria que pasó por Call of Duty en Infinity Ward, Titanfall en Respawn y Fortnite en Epic Games.\n\nSegún Activision, el equipo está formado por gente que ha trabajado en Halo, Gears of War, Titanfall, Destiny, Call of Duty y Apex Legends. Rob Kostich, presidente de la compañía, aseguró que la meta es crear \"el mejor juego de Halo de la historia\". Eso sí: no hay plataformas, nombre ni ventana de lanzamiento, y el proyecto está en una etapa muy temprana.\n\nEl anuncio llega meses después de la reestructuración de Xbox de septiembre, que dejó muy golpeado a Halo Studios (antes 343 Industries) y pasó la franquicia a Activision. Halo: Campaign Evolved queda así como el último trabajo de Halo Studios con el Jefe Maestro.\n\n¿Les da confianza un equipo de veteranos de shooters o preferirían que Halo se hubiese quedado en casa?",
+      "fuentes": [
+        {
+          "nombre": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/03/activision-announces-the-studio-making-the-next-halo-game"
+        },
+        {
+          "nombre": "Wccftech",
+          "url": "https://wccftech.com/next-halo-developer-methodical-games-activision/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-talos-principle-3-11-marzo-devolver-direct",
+      "fecha": "2026-12-04",
+      "titulo": "The Talos Principle 3 sale el 11 de marzo de 2027 y confirma versión para Xbox",
+      "juego": "The Talos Principle 3",
+      "etiqueta": "#TalosPrinciple",
+      "imagen": "",
+      "contenido": "El Devolver Direct de ayer trajo la fecha que esperaban los fans de los puzles filosóficos: The Talos Principle 3, de Croteam, llegará el 11 de marzo de 2027 a PC, PlayStation 5 y Xbox Series X|S. La versión de Xbox es nueva, porque hasta ahora solo se había confirmado para PC y PS5. Ya tiene tráiler y página en Steam, aunque todavía no hay precio.\n\nEsta tercera entrega se presenta como el cierre de la trilogía. La historia transcurre en un futuro lejano donde la humanidad ya no existe y las máquinas pensantes ocupan su lugar. El escenario principal es la Anomalía, una especie de puente hacia recuerdos fragmentados de otros mundos. Croteam promete más de 12 mundos con sus propias historias y personajes, mecánicas nuevas en cada tramo y puzles opcionales más difíciles para los veteranos.\n\nEl Direct también presentó seis indies para PC, entre ellos Apomo District, un soulslike acogedor con inspiración en Ghibli, y North Shore, una aventura de patinaje sobre hielo en el Canadá del siglo XIX. Basalt: The Cursed Vein e Inari: The Seven Daughters ya tienen pruebas abiertas en Steam.",
+      "fuentes": [
+        {
+          "nombre": "Press Start",
+          "url": "https://press-start.com.au/news/playstation/2026/12/04/everything-announced-at-devolver-direct-2026/"
+        },
+        {
+          "nombre": "Output Lag",
+          "url": "https://outputlag.com/news/the-talos-principle-3-lands-on-pc-xbox-series-xs-and-playstation-5-on-march-11-2027/"
+        },
+        {
+          "nombre": "TheSixthAxis",
+          "url": "https://www.thesixthaxis.com/2026/12/03/the-devolver-direct-2026-had-six-new-indie-game-reveals/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-broken-sword-smoking-mirror-reforged-21-enero",
+      "fecha": "2026-12-04",
+      "titulo": "Broken Sword: The Smoking Mirror – Reforged llega el 21 de enero de 2027",
+      "juego": "Broken Sword - The Smoking Mirror: Reforged",
+      "etiqueta": "#BrokenSword",
+      "imagen": "",
+      "contenido": "Revolution Software ya le puso fecha a su nueva versión de Broken Sword II: The Smoking Mirror – Reforged saldrá el 21 de enero de 2027 en PC, PlayStation 5, Xbox Series X|S, Xbox One, Nintendo Switch y, como novedad confirmada, Switch 2. En PC estará en Steam, GOG y Epic Games Store, con versión nativa para Linux. El precio todavía no es oficial.\n\nEs una reinterpretación de la aventura gráfica de 1997 en la que George Stobbart y Nico Collard recorren París, Londres, el Caribe y Centroamérica. Los fondos se volvieron a pintar a mano en 4K a partir de los bocetos originales a lápiz, y las animaciones combinan cuadros del juego clásico con trabajo nuevo dibujado a mano. La banda sonora de Barrington Pheloung vuelve remasterizada, y con solo pulsar un botón se puede cambiar al aspecto original en 480p.\n\nEs el mismo camino que siguió el primer juego con Shadow of the Templars – Reforged. Para los que crecieron con los point-and-click de los noventa, es una buena excusa para volver, y para los nuevos, una puerta de entrada a un clásico del género.",
+      "fuentes": [
+        {
+          "nombre": "Time Extension",
+          "url": "https://www.timeextension.com/news/2026/12/broken-sword-ii-remake-the-smoking-mirror-reforged-launches-on-pc-and-consoles-january-2027"
+        },
+        {
+          "nombre": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/broken-sword-the-smoking-mirror-reforged-set-to-arrive-january-21-2027/"
+        },
+        {
+          "nombre": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/broken-sword-the-smoking-mirror-reforged-gets-release-date-also-confirmed-for-nintendo-switch-2/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-petit-planet-hoyoverse-lanzamiento-4-diciembre",
+      "fecha": "2026-12-04",
+      "titulo": "Petit Planet, el simulador de vida espacial de HoYoverse, ya está disponible en PC y móviles",
+      "juego": "Petit Planet",
+      "etiqueta": "#PetitPlanet",
+      "imagen": "",
+      "contenido": "HoYoverse, el estudio detrás de Genshin Impact y Honkai: Star Rail, lanza hoy 4 de diciembre Petit Planet, su primer simulador de vida. El juego es gratuito y llega a PC, iOS y Android con progreso compartido entre plataformas. La versión para Nintendo Switch 2 está prevista para 2027.\n\nLa propuesta es tranquila: eres un cuidador de planetas que llega al Mar Estelar y debe hacer crecer una semilla hasta convertirla en un gran árbol que va cambiando el paisaje, las estaciones y el ecosistema de tu pequeño mundo. Hay más de mil prendas y muebles para personalizarlo, vecinos con los que convivir, barcos para explorar islotes cercanos y minijuegos y subastas en un mercado galáctico.\n\nCon el lanzamiento arranca también su primer evento de creaciones de temporada, que premia con objetos dentro del juego a quienes compartan sus diseños. Es una apuesta distinta para una compañía conocida por sus RPG de acción, y entra a competir en el terreno de los juegos acogedores. ¿Le darán una oportunidad o prefieren que HoYoverse siga con la acción?",
+      "fuentes": [
+        {
+          "nombre": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/28004/hoyoverses-petit-planet-to-launch-globally-on-december-4"
+        },
+        {
+          "nombre": "Pocket Gamer.biz",
+          "url": "https://www.pocketgamer.biz/hoyoverses-petit-planet-sets-december-4th-release-date/"
+        },
+        {
+          "nombre": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/today-in-gaming-news-december-3-2026"
+        }
+      ]
+    },
     {
       "id": "2026-12-03-marvels-iron-man-ea-motive-trailer-hoy",
       "fecha": "2026-12-03",
@@ -796,82 +884,6 @@
         {
           "nombre": "DayOne",
           "url": "https://playday.one/2026/11/17/phasmophobia-resonance-update-drops-24-november-play-anywhere-support/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-23-bioware-cierra-definitivamente-20-noviembre",
-      "fecha": "2026-11-23",
-      "titulo": "BioWare, el estudio de Mass Effect y Dragon Age, cerró sus puertas el 20 de noviembre",
-      "juego": "Dragon Age: The Veilguard",
-      "etiqueta": "#BioWare",
-      "imagen": "",
-      "contenido": "Se acabó una era. El viernes 20 de noviembre fue el último día de trabajo de BioWare en Edmonton, Canadá, tal como confirmó en X Devon Gardner, exdirector de desarrollo y licencias del estudio. El cierre lo había anunciado Electronic Arts el 21 de octubre, dentro de una reestructuración que eliminó unos 400 puestos en la compañía, cerca de 50 de ellos en BioWare.\n\nCon la decisión también se detuvo el desarrollo temprano del próximo Mass Effect. Ni las peticiones de los fans, que reunieron cientos de miles de firmas, ni la presión de algunos políticos canadienses lograron cambiar el rumbo de EA, que tras su compra por 55.000 millones de dólares arrastra una deuda considerable. Su último juego fue Dragon Age: The Veilguard, que no alcanzó las ventas esperadas.\n\nFundada en 1995, BioWare dejó huella con Baldur's Gate, Knights of the Old Republic, Mass Effect y Dragon Age, sagas que definieron el RPG occidental durante dos décadas. Las marcas siguen en manos de EA, así que su futuro queda en el aire.\n\n¿Cuál es el juego de BioWare que más te marcó?",
-      "fuentes": [
-        {
-          "nombre": "VGTimes",
-          "url": "https://vgtimes.com/gaming-news/175328-bioware-has-closed-after-31-years-with-november-20-as-its-final-working-day.html"
-        },
-        {
-          "nombre": "Instant Gaming News",
-          "url": "https://news.instant-gaming.com/en/articles/23138-bioware-closed-its-doors-officially-on-november-20"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-23-fallout-a-wasteland-full-of-cats-devcats",
-      "fecha": "2026-11-23",
-      "titulo": "Bethesda confirma A Wasteland Full of Cats, un juego de gatos inspirado en Fallout",
-      "juego": "Fallout 4",
-      "etiqueta": "#Fallout",
-      "imagen": "",
-      "contenido": "Fallout tendrá un spin-off muy distinto a lo habitual. Bethesda confirmó A Wasteland Full of Cats, un juego de objetos ocultos y puzles ambientado en el universo de la saga y desarrollado por Devcats, el estudio brasileño detrás de la serie A Building Full of Cats. El anuncio llegó desde la cuenta oficial de Fallout en X, que reconoció que el proyecto salió a la luz antes de lo previsto, ya que una clasificación australiana lo había filtrado en octubre.\n\nEl protagonista será Fofiño, un gato que ya apareció en Cats Love Boxes, y el lanzamiento va de la mano de una campaña de rescate animal con la organización Dallas Pets Alive. Por ahora no hay fecha, plataformas ni imágenes del juego; Bethesda solo promete más detalles próximamente.\n\nEs una colaboración curiosa: Fallout llevando su estética retrofuturista a un género relajado y con causa benéfica detrás. ¿Le darían una oportunidad a una versión gatuna del Yermo?",
-      "fuentes": [
-        {
-          "nombre": "Game Rant",
-          "url": "https://gamerant.com/fallout-cat-game-wasteland-full-of-cats-devcats-puzzle-adventure/"
-        },
-        {
-          "nombre": "MIXED",
-          "url": "https://mixed-news.com/en/fallout-inspired-wasteland-full-of-cats-bethesda-devcats-rescue/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-23-activision-banjo-kazooie-oferta-empleo",
-      "fecha": "2026-11-23",
-      "titulo": "Activision se presenta como la nueva casa de Banjo-Kazooie en una oferta de empleo",
-      "juego": "Banjo-Kazooie",
-      "etiqueta": "#BanjoKazooie",
-      "imagen": "",
-      "contenido": "Banjo-Kazooie cambió de casa dentro de Microsoft. Una oferta de empleo publicada por Activision en LinkedIn, para un puesto de gestión de proyectos en \"franquicias emergentes\", incluye al oso y al pájaro de Rare en la lista de marcas de la compañía, junto a Call of Duty, Crash Bandicoot, Spyro y las recién incorporadas Halo, Age of Empires y Sea of Thieves.\n\nEl contexto ayuda a entenderlo: en septiembre Xbox anunció que Halo, World's Edge y Rare pasaban a depender de Activision. La oferta menciona además que el puesto liderará la publicación de un juego premium para consola y PC, aunque no dice cuál.\n\nConviene ir con calma: no hay ningún juego nuevo de Banjo anunciado. Lo único confirmado es que la licencia ahora está bajo el paraguas de Activision. Aun así, la saga lleva 18 años dormida desde Nuts & Bolts en Xbox 360, y en meses recientes estudios como Toys for Bob han mostrado interés público en ella.\n\n¿Quieren un regreso nuevo o les bastaría con una remasterización?",
-      "fuentes": [
-        {
-          "nombre": "VGC",
-          "url": "https://www.videogameschronicle.com/news/activision-refers-itself-as-the-home-of-banjo-kazooie-in-new-job-listing/"
-        },
-        {
-          "nombre": "TheGamer",
-          "url": "https://www.thegamer.com/banjo-kazooie-activision-job-listing/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-23-horror-game-awards-2026-hellraiser-revival-goty",
-      "fecha": "2026-11-23",
-      "titulo": "Hellraiser: Revival gana el GOTY de los Horror Game Awards y RE Requiem suma cuatro premios",
-      "juego": "Clive Barker's Hellraiser: Revival",
-      "etiqueta": "#HorrorGameAwards",
-      "imagen": "",
-      "contenido": "Los Horror Game Awards 2026, celebrados la noche del 20 de noviembre, dejaron una sorpresa: Clive Barker's Hellraiser: Revival se llevó el premio a juego de terror del año. Doug Bradley, que vuelve a dar vida a Pinhead, también ganó como mejor actuación.\n\nResident Evil Requiem fue el más premiado de la noche, con cuatro galardones: elección del público, juego más aterrador, mejor narrativa y mejor accesibilidad. Silent Hill: Townfall ganó el premio de la crítica, Bloober Team fue elegido mejor desarrollador y su remake de Silent Hill, el juego de terror más esperado. En el terreno indie destacó Tenebris Somnia, con mejor juego independiente y mejor dirección de arte. Dead by Daylight, REANIMAL y Routine también salieron con premio, y Akira Yamaoka recibió el reconocimiento a toda su trayectoria.\n\nLa gala trajo además una decena de tráileres, entre ellos la colaboración de Dead by Daylight con Terrifier y una actualización gratuita de 1666: Amsterdam prevista para diciembre.\n\n¿Les parece justo el GOTY o le tocaba a Requiem?",
-      "fuentes": [
-        {
-          "nombre": "VGTimes",
-          "url": "https://vgtimes.com/gaming-news/175403-the-best-horror-games-of-2026-revealed-full-list-of-the-horror-game-awards-winners.html"
-        },
-        {
-          "nombre": "Instant Gaming News",
-          "url": "https://news.instant-gaming.com/en/articles/23144-the-2026-horror-game-awards-a-roundup-of-the-winners-and-announcements"
         }
       ]
     }
