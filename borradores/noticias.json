@@ -1,6 +1,67 @@
 {
-  "actualizado": "2026-12-06T10:46:46Z",
+  "actualizado": "2026-12-07T10:57:55Z",
   "borradores": [
+    {
+      "id": "2026-12-07-fire-emblem-fortunes-weave-ola-2-version-1-2-0",
+      "fecha": "2026-12-07",
+      "titulo": "Fire Emblem: Fortune's Weave suma su segunda ola de DLC y la versión 1.2.0 el 16 de diciembre",
+      "juego": "Fire Emblem: Fortune's Weave",
+      "etiqueta": "#FireEmblem",
+      "imagen": "",
+      "contenido": "Nintendo confirmó a través de la app Nintendo Today que Fire Emblem: Fortune's Weave tendrá doble novedad el miércoles 16 de diciembre: la segunda ola de su Pase de expansión y la actualización gratuita 1.2.0.\n\nLa ola 2 permite sumar al ejército, en la Parte III, a Aurora, Smyrnos y Jurah para el enfrentamiento contra Balor. Cada uno se desbloquea con una misión propia después de restaurar su templo, aunque llegan con límites: no suben de nivel, no cambian de clase y no pueden usar las instalaciones de Dagsion. El paquete incluye además cuatro trajes especiales que se consiguen según las rutas de los Señores de la Llama que hayas completado.\n\nLa actualización gratis, disponible tengas o no el DLC, convierte a Anna en unidad reclutable en la Parte III, añade accesorios de colaboración con Fire Emblem Shadows, una opción para cambiar la apariencia de los personajes (que también se ve en los mapas de batalla) y regala 3.000 fragmentos de karma. También hace más fácil leer las habilidades y el pronóstico de combate con un código de colores más claro.\n\n¿Ya terminaron la Parte III o estaban esperando este contenido para volver?",
+      "fuentes": [
+        {
+          "nombre": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week"
+        },
+        {
+          "nombre": "Serenes Forest",
+          "url": "https://serenesforest.net/2026/12/07/fortunes-weave-free-update-1-2-0-and-dlc-wave-2-arriving-on-16th-december/"
+        },
+        {
+          "nombre": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21871-fire-emblem-fortunes-weave-expansion-pass-wave-2-release-date-new-features-costumes-free-update-version-1-2-0"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-persona-3-reload-4-millones-persona-4-revival-switch-2",
+      "fecha": "2026-12-07",
+      "titulo": "Persona 3 Reload pasa los 4 millones y Atlus explica el retraso de P4 Revival en Switch 2",
+      "juego": "Persona 3 Reload",
+      "etiqueta": "#Persona",
+      "imagen": "",
+      "contenido": "Persona 3 Reload ya pasó los cuatro millones de copias vendidas en todo el mundo. Atlus compartió la cifra en una entrevista con el medio coreano This is Game, apenas seis meses después de anunciar en junio que había llegado a los tres millones. El remake está disponible en PC, PS5, PS4, Xbox Series X|S, Xbox One y Switch 2.\n\nEn esa misma conversación, el productor ejecutivo Kazuhisa Wada habló de Persona 4 Revival, el próximo remake del estudio. El juego sale el 18 de febrero de 2027 en PS5, Xbox Series X|S y PC, pero la versión de Switch 2 no llegará hasta el 20 de mayo. Según Wada, el retraso se debe por completo a la optimización para el hardware: el equipo empezó el desarrollo sin información sobre la consola, y adaptar los efectos visuales y las funciones de Unreal Engine resultó tan complicado que llegaron a plantearse descartar esa versión. Fue el propio Wada quien insistió en seguir adelante.\n\nLos números dejan claro que la apuesta de Atlus por rehacer sus clásicos le está saliendo bien. ¿Esperarán hasta mayo para jugar Persona 4 Revival en Switch 2 o lo jugarán desde febrero en otra plataforma?",
+      "fuentes": [
+        {
+          "nombre": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21870-persona-3-reload-sales-numbers-new-2026-4-million-copies"
+        },
+        {
+          "nombre": "Noisy Pixel",
+          "url": "https://noisypixel.net/persona-3-reload-4-million-sales-persona-4-revival-switch-2-delay/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-crusader-kings-3-silk-and-silver-ia-eventos",
+      "fecha": "2026-12-07",
+      "titulo": "El director de Crusader Kings III admite que usó IA en eventos de Silk and Silver",
+      "juego": "Crusader Kings III",
+      "etiqueta": "#CrusaderKings",
+      "imagen": "",
+      "contenido": "Alexander Oltner, director de Crusader Kings III, reconoció en los foros oficiales de Paradox que se apoyó en inteligencia artificial al escribir parte de los eventos de Silk and Silver, la expansión que salió en noviembre. La admisión llegó después de que la comunidad pasara días señalando textos de calidad muy irregular en el nuevo contenido.\n\nOltner explicó que la redacción era suya, pero que usó IA para generar ideas y sugerir frases, y que dejó pasar más fragmentos de los que debía. El problema de fondo, según él, es que esos eventos se saltaron la segunda revisión habitual porque su aprobación como director contaba como la definitiva. También aceptó que una parte de los eventos queda muy por debajo de los estándares del equipo.\n\nLa solución: esos eventos serán reescritos por personas y pasarán por el proceso completo de revisión, sin atajos. La corrección llegará con la actualización 1.21.2, prevista antes de Navidad, y Oltner dejará de tener la última palabra en las aprobaciones.\n\nEl caso se suma al debate sobre el uso de IA generativa en los videojuegos y sobre qué deberían saber los jugadores cuando pagan por una expansión. ¿Les parece suficiente la respuesta de Paradox?",
+      "fuentes": [
+        {
+          "nombre": "Kotaku",
+          "url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250"
+        },
+        {
+          "nombre": "Destructoid",
+          "url": "https://www.destructoid.com/crusader-kings-3-events-were-written-using-ai/"
+        }
+      ]
+    },
     {
       "id": "2026-12-06-marathon-symbiosis-8-diciembre-pve",
       "fecha": "2026-12-06",
@@ -842,98 +903,6 @@
         {
           "nombre": "ConsolePCGaming",
           "url": "https://consolepcgaming.com/cities-skylines-iis-free-update-will-add-4-biomes-and-new-city-tools-on-dec-2/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-ps-plus-diciembre-tony-hawk-xenoverse-amnesia",
-      "fecha": "2026-11-26",
-      "titulo": "PS Plus de diciembre: Tony Hawk's Pro Skater 3 + 4, Dragon Ball Xenoverse 2 y Amnesia",
-      "juego": "Tony Hawk's Pro Skater 3 + 4",
-      "etiqueta": "#PSPlus",
-      "imagen": "",
-      "contenido": "Sony ya confirmó los juegos mensuales de PlayStation Plus Essential para diciembre, los últimos del año. Son tres: Tony Hawk's Pro Skater 3 + 4 (PS5 y PS4), Dragon Ball Xenoverse 2 (PS5 y PS4) y Amnesia: The Bunker (PS4). Estarán disponibles desde el martes 1 de diciembre y se podrán añadir a la biblioteca hasta el lunes 4 de enero.\n\nEl más llamativo es el regreso de Tony Hawk, que reúne dos entregas clásicas de la saga de skate con gráficos rehechos. Xenoverse 2, por su parte, sigue siendo uno de los juegos de Dragon Ball con comunidad más activa gracias a su creación de personajes y sus años de contenido. Y Amnesia: The Bunker es la opción de terror: un refugio de la Primera Guerra Mundial, una sola criatura que te caza y muy pocos recursos para sobrevivir.\n\nSi todavía no has reclamado los juegos de noviembre (Dead Island 2, Tomb Raider IV-VI Remastered y Monster Train 2), tienes hasta el lunes 30 de noviembre. Los catálogos de Extra y Premium se anunciarán más adelante. ¿Con cuál de los tres te quedas para las fiestas?",
-      "fuentes": [
-        {
-          "nombre": "PlayStation Blog",
-          "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
-        },
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/11/playstation-plus-monthly-games-lineup-for-december-2026-announced"
-        },
-        {
-          "nombre": "GamingBible",
-          "url": "https://www.gamingbible.com/news/platform/playstation/playstation-plus-essential-tier-free-games-december-2026-ps5-930862-20261125"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-silksong-cherry-time-sea-of-sorrow-27-noviembre",
-      "fecha": "2026-11-26",
-      "titulo": "Team Cherry hará un directo el 27 de noviembre con novedades de Silksong: Sea of Sorrow",
-      "juego": "Hollow Knight: Silksong",
-      "etiqueta": "#Silksong",
-      "imagen": "",
-      "contenido": "Team Cherry anunció Cherry Time!, una transmisión especial que se emitirá este viernes 27 de noviembre a las 10:00 a. m. (hora del este de EE. UU.), es decir, a las 11:00 a. m. en República Dominicana y Bolivia, 9:00 a. m. en Ciudad de México y 16:00 en España. Durará alrededor de media hora.\n\nEl plato fuerte será Sea of Sorrow, la expansión gratuita de Hollow Knight: Silksong que el estudio australiano presentó hace casi un año con temática marina, nuevas zonas y nuevos jefes. Hasta ahora solo se sabía que llegaría en 2026, así que con el año a punto de terminar, la gran pregunta es si por fin tendrá fecha concreta. Team Cherry también promete otros anuncios, sin dar más pistas.\n\nConociendo lo poco que se prodiga el estudio, cualquier evento propio de Team Cherry es noticia. La comunidad lleva meses esperando más detalles de la expansión, y esta es la primera señal clara de vida en mucho tiempo. ¿Qué esperas ver: fecha de lanzamiento, un nuevo proyecto o algo de Hollow Knight original?",
-      "fuentes": [
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/11/cherry-time-broadcast-set-for-november-27-featuring-exciting-announcements-and-hollow-knight-silksong-free-expansion-sea-of-sorrow"
-        },
-        {
-          "nombre": "Vandal",
-          "url": "https://vandal.elespanol.com/noticia/2026329034/team-cherry-anuncia-un-nuevo-evento-dedicado-a-hollow-knight-silksong-con-novedades-de-su-primera-expansion/"
-        },
-        {
-          "nombre": "Eurogamer",
-          "url": "https://www.eurogamer.net/hollow-knight-silksong-dlc-livestream-sea-of-sorrows-update"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-lords-of-the-fallen-2-abril-2027",
-      "fecha": "2026-11-26",
-      "titulo": "Lords of the Fallen II se va a abril de 2027; la fecha exacta llegará en diciembre",
-      "juego": "Lords of the Fallen II",
-      "etiqueta": "#LordsOfTheFallen",
-      "imagen": "",
-      "contenido": "Marek Tyminski, fundador y CEO de CI Games, confirmó en X que Lords of the Fallen II saldrá en abril de 2027 y que el día exacto se anunciará en diciembre. Es un nuevo movimiento en el calendario: el juego estaba pensado primero para la segunda mitad de 2026 y luego pasó al primer trimestre de 2027.\n\nLa razón, según la propia editora, es evitar una temporada muy competida y darle al juego su propio espacio, algo que ya había mencionado antes al hablar de un 2026 cargado con lanzamientos como GTA VI. El desarrollo sigue en manos de Hexworks, el mismo equipo del reinicio de 2023.\n\nEl soulslike se presentó en la Gamescom Opening Night Live de 2025 y es una de las apuestas más importantes de CI Games. Con la fecha concreta prometida para el mes que viene, no sería raro verlo con material nuevo en las próximas semanas, aunque el estudio no ha confirmado ninguna aparición. ¿Te parece bien esperar un poco más si eso significa un lanzamiento más pulido?",
-      "fuentes": [
-        {
-          "nombre": "GamesRadar+",
-          "url": "https://www.gamesradar.com/games/action-rpg/lords-of-the-fallen-2-launches-in-april-2027-boss-of-the-soulslike-rpg-announces-and-a-release-date-is-coming-next-month/"
-        },
-        {
-          "nombre": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/lords-of-the-fallen-2-launches-april-2027-final-date-coming-next-month"
-        },
-        {
-          "nombre": "Kotaku en Español",
-          "url": "https://es.kotaku.com/uno-de-los-grandes-rivales-de-dark-souls-despeja-las-dudas-sobre-su-lanzamiento-tras-haber-cambiado-sus-planes-por-gta-6-2000058229"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-yooka-laylee-impossible-lair-definitive-15-diciembre",
-      "fecha": "2026-11-26",
-      "titulo": "Yooka-Laylee and the Impossible Lair tendrá Definitive Edition el 15 de diciembre",
-      "juego": "Yooka-Laylee and the Impossible Lair",
-      "etiqueta": "#YookaLaylee",
-      "imagen": "",
-      "contenido": "Playtonic anunció Yooka-Laylee and the Impossible Lair: Definitive Edition, una versión mejorada del plataformas 2D de 2019. Sale el 15 de diciembre en PS5, Switch 2 y PC (Steam).\n\nEn PS5 y Switch 2 llega con mayor resolución, un modo a 120 fps (en PS5 con resolución 4K), iluminación y sombras mejoradas, dos bandas sonoras orquestadas y el paquete descargable Trowzer's Top Tonic Pack incluido. En PC tendrá las mismas mejoras y además un nuevo preajuste gráfico Ultra. Quienes ya tienen el juego en Steam recibirán la actualización gratis.\n\nLa base no cambia: niveles que se transforman (se inundan, se congelan o se voltean), más de 60 tónicos ocultos para modificar las reglas y el Impossible Lair, el desafío final que se puede intentar desde el principio. Para muchos fue la mejor entrega de la serie, así que es una buena noticia que llegue a las consolas nuevas con un acabado más pulido. ¿Lo jugaste en su momento o te lo dejaste pasar?",
-      "fuentes": [
-        {
-          "nombre": "Playtonic (X)",
-          "url": "https://x.com/PlaytonicGames/status/2125639616690614412"
-        },
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/11/yooka-laylee-and-the-impossible-lair-definitive-edition-announced-for-ps5-switch-2-and-pc"
-        },
-        {
-          "nombre": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/yooka-laylee-and-the-impossible-lair-is-getting-a-definitive-edition-on-switch-2"
         }
       ]
     }
