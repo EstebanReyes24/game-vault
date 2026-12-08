@@ -1,6 +1,86 @@
 {
-  "actualizado": "2026-12-07T10:57:55Z",
+  "actualizado": "2026-12-08T10:47:39Z",
   "borradores": [
+    {
+      "id": "2026-12-08-bonfire-studios-cierra-arkheron-31-diciembre",
+      "fecha": "2026-12-08",
+      "titulo": "Bonfire Studios cierra y Arkheron apagará sus servidores el 31 de diciembre",
+      "juego": "Arkheron",
+      "etiqueta": "#Arkheron",
+      "imagen": "",
+      "contenido": "Bonfire Studios, el estudio que fundó Rob Pardo, exdirector creativo de Blizzard, va a cerrar. Lo anunció el 7 de diciembre en un mensaje de despedida publicado en Steam, apenas diez días después de lanzar Arkheron en acceso anticipado, el 27 de noviembre. El equipo admite que ni las ventas ni la cantidad de jugadores alcanzaron lo que necesitaban: \"llegamos al final de nuestra financiación\", resume el comunicado.\n\nArkheron, un juego de acción competitiva con vista isométrica en el que equipos escalan una torre llena de peligros, salió en PC, PS5 y Xbox Series. Sus servidores se apagarán el 31 de diciembre de 2026. Hasta entonces, todos los modos se pueden jugar gratis y el estudio promete reembolsar por completo todas las compras, incluida la Supporter Edition; todavía están coordinando con las tiendas cómo y cuándo se hará.\n\nEs un golpe duro para un proyecto que estuvo años en desarrollo y que tenía detrás a uno de los nombres clave de World of Warcraft. También vuelve a poner sobre la mesa lo difícil que es abrirse paso hoy con un juego competitivo nuevo. ¿Llegaron a probarlo?",
+      "fuentes": [
+        {
+          "nombre": "Steam (Bonfire Studios)",
+          "url": "https://store.steampowered.com/news/app/3333850/view/699909037811043081"
+        },
+        {
+          "nombre": "Kotaku",
+          "url": "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709"
+        },
+        {
+          "nombre": "Noisy Pixel",
+          "url": "https://noisypixel.net/bonfire-studios-closure-arkheron-server-shutdown/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-onimusha-way-of-the-sword-2-millones",
+      "fecha": "2026-12-08",
+      "titulo": "Onimusha: Way of the Sword supera los 2 millones de copias en tres meses",
+      "juego": "Onimusha: Way of the Sword",
+      "etiqueta": "#Onimusha",
+      "imagen": "",
+      "contenido": "Capcom confirmó que Onimusha: Way of the Sword ya pasó de los 2 millones de copias vendidas en todo el mundo. El juego salió el 4 de septiembre de 2026 y vendió su primer millón el mismo día del lanzamiento, así que en unos tres meses duplicó esa cifra. La compañía lo anunció en su sección de relaciones con inversionistas, y la cuenta oficial de la saga lo celebró con una ilustración y un mensaje agradeciendo que mucha gente lo siga jugando.\n\nEl título está disponible en PS5, Xbox Series X|S, Nintendo Switch 2 y PC. Con este resultado, la serie Onimusha suma más de 11 millones de unidades acumuladas, según los datos de Capcom al 30 de septiembre.\n\nMás allá del número, el dato importa por lo que dice de la estrategia de Capcom: la empresa ha repetido que quiere revivir franquicias que llevaban años dormidas, y el regreso de Onimusha, tras unos 20 años sin una entrega nueva, le está dando la razón. ¿Qué otra saga de Capcom les gustaría ver de vuelta?",
+      "fuentes": [
+        {
+          "nombre": "Game*Spark",
+          "url": "https://en.gamespark.jp/article/2026/12/08/3082.html"
+        },
+        {
+          "nombre": "Game2Wins",
+          "url": "https://news.game2wins.com/console/the-outstanding-onimusha-way-of-the-sword-surpasses-2-million-sales-milestone"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-crimson-desert-7-millones",
+      "fecha": "2026-12-08",
+      "titulo": "Crimson Desert pasa los 7 millones de copias vendidas, confirma Pearl Abyss",
+      "juego": "Crimson Desert",
+      "etiqueta": "#CrimsonDesert",
+      "imagen": "",
+      "contenido": "Pearl Abyss anunció el 7 de diciembre que Crimson Desert ya superó los 7 millones de copias vendidas en todo el mundo. Lo hizo desde la cuenta oficial del juego en X, con un mensaje navideño de agradecimiento a los jugadores. La cifra cuenta solo el juego base: no incluye Charting the Unknown, su primera expansión de pago.\n\nEl RPG de mundo abierto salió el 19 de marzo en PS5, Xbox Series X|S y PC (Steam y Epic Games Store), además de Mac. Su ritmo ha sido constante: 2 millones en el primer día, más de 5 millones a mediados de abril, 6 millones en junio y ahora 7 millones antes de cerrar el año. Pearl Abyss no dio desglose por plataforma ni datos de ingresos.\n\nEl juego sigue recibiendo soporte: el parche 2.06.00, de finales de noviembre, mejoró el inventario y el sistema de vivienda. Además, en noviembre ganó el premio a juego del año de PC en los Golden Joystick Awards. Para un estudio conocido sobre todo por Black Desert Online, es un salto enorme fuera del terreno de los MMO.",
+      "fuentes": [
+        {
+          "nombre": "FluxGamer",
+          "url": "https://fluxgamer.com/crimson-desert-7-million-sales-pearl-abyss"
+        },
+        {
+          "nombre": "PC Central",
+          "url": "https://pccentral.net/crimson-desert-7-million-copies-sold-holiday-artwork-dlc-hints/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-stranger-than-heaven-trailer-actos-4-5-show-17-diciembre",
+      "fecha": "2026-12-08",
+      "titulo": "Stranger Than Heaven cierra sus tráileres con Atami y Shinjuku y anuncia un show el 17",
+      "juego": "Stranger Than Heaven",
+      "etiqueta": "#StrangerThanHeaven",
+      "imagen": "",
+      "contenido": "SEGA y Ryu Ga Gotoku Studio publicaron el último tráiler de historia de Stranger Than Heaven, dedicado al Acto 4 (Atami) y al Acto 5 (Shinjuku). Con él se completa la serie de avances que recorrió las cinco ciudades y épocas del juego. En Atami, ya convertida en destino turístico, Makoto Daito intenta empezar de nuevo y recupera su pasión por el espectáculo; en Shinjuku, en cambio, se le ve perdido entre las multitudes.\n\nEl juego sale el 15 de enero de 2027 en PS5, Xbox Series X|S y PC (Steam y Microsoft Store), y también llegará a Game Pass.\n\nAdemás, SEGA confirmó un Stranger Than Heaven Special Show para el 17 de diciembre a las 9:00 a. m. (hora del Este de EE. UU.), donde promete \"un anuncio importante\". Todavía no se sabe de qué se trata. A poco más de un mes del estreno, es de los lanzamientos más interesantes de enero para quienes disfrutan la narrativa de los creadores de Yakuza.",
+      "fuentes": [
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-4-atami-act-5-shinjuku-story-trailer"
+        },
+        {
+          "nombre": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21873-stranger-than-heaven-act-4-atami-act-5-shinjuku-new-story-trailer-gameplay"
+        }
+      ]
+    },
     {
       "id": "2026-12-07-fire-emblem-fortunes-weave-ola-2-version-1-2-0",
       "fecha": "2026-12-07",
@@ -804,105 +884,6 @@
         {
           "nombre": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/11/pokemon-champions-x-pokemon-go-collab-taking-place-next-month"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-mario-kart-world-1-9-ocho-pistas",
-      "fecha": "2026-11-27",
-      "titulo": "Mario Kart World 1.9.0 ya está disponible: ocho pistas nuevas gratis y repeticiones",
-      "juego": "Mario Kart World",
-      "etiqueta": "#MarioKartWorld",
-      "imagen": "",
-      "contenido": "Nintendo lanzó la actualización 1.9.0 de Mario Kart World en Switch 2, y es de las grandes: ocho circuitos nuevos sin costo extra. Son versiones remezcladas de pistas clásicas, todas con el sufijo \"2\": Airship Fortress, Desert Hills, Salty Salty Speedway, DK Pass, Koopa Troopa Beach, Shy Guy Bazaar, Mario Bros. Circuit y Wario Stadium. Se pueden correr en VS, contrarreloj y en carreras online o locales.\n\nEl modo Knockout Tour también suma dos rutas para 24 jugadores: Feather Rally, que va de Mario Bros. Circuit a Boo Cinema, y Lucky Cat Rally, de Great ? Block Ruins a Sky-High Sundae.\n\nLa otra novedad fuerte es un apartado de Repeticiones en el menú principal. El juego guarda solo las últimas carreras y batallas, y borra las más viejas cuando se llena el espacio. Ojo: las partidas de versiones anteriores no se guardan, y si abandonas una carrera a mitad, tampoco. El parche añade además misiones de interruptor P en el modo libre online, confeti en los resultados y una lista larga de correcciones.\n\n¿Cuál de estas pistas clásicas es tu favorita?",
-      "fuentes": [
-        {
-          "nombre": "Game Informer",
-          "url": "https://gameinformer.com/2026/11/25/new-mario-kart-world-update-adds-8-more-tracks-two-new-knockout-tour-routes-and-more"
-        },
-        {
-          "nombre": "VGC",
-          "url": "https://www.videogameschronicle.com/news/mario-kart-world-gets-a-new-free-update-adding-eight-new-tracks-and-other-features/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-rockstar-votacion-sindicato-rechazada",
-      "fecha": "2026-11-27",
-      "titulo": "Los trabajadores de Rockstar votan en contra de reconocer al sindicato tras GTA VI",
-      "juego": "Grand Theft Auto VI",
-      "etiqueta": "#Rockstar",
-      "imagen": "",
-      "contenido": "Una semana después del lanzamiento de GTA VI, la plantilla de Rockstar Games rechazó el acuerdo de reconocimiento sindical. La votación se hizo del 12 al 26 de noviembre, participó algo más del 93 % del personal habilitado (1.544 votos) y el resultado fue claro: 75 % en contra y 25 % a favor.\n\nEl acuerdo, impulsado por el IWGB Game Workers Union, habría formalizado la negociación colectiva sobre horas extra, bonos, despidos y uso de IA. Con este resultado, Rockstar no estará obligada a reunirse de forma regular con representantes sindicales. Jennifer Kolbe, jefa de publicación del estudio, dijo que el voto muestra apoyo a mantener \"relaciones directas\" y diálogo abierto con la empresa.\n\nEl tema llega con historia detrás: en octubre de 2025 Rockstar despidió a más de 30 empleados. El sindicato lo considera un caso de represión sindical, mientras que el estudio lo niega, y el caso sigue pendiente ante un tribunal laboral. Quienes apoyaban el acuerdo dicen que seguirán luchando.\n\nEs un recordatorio de que el juego más grande del año también tiene una conversación laboral abierta detrás.",
-      "fuentes": [
-        {
-          "nombre": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/rockstar-workers-vote-overwhelmingly-against-union-recognition/"
-        },
-        {
-          "nombre": "Kotaku",
-          "url": "https://kotaku.com/rockstar-games-union-vote-fails-as-75-percent-of-devs-vote-no-2001000621"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-space-marine-2-decimation-weekly-clash",
-      "fecha": "2026-11-27",
-      "titulo": "Space Marine 2 recibe Decimation: PvP semanal, seis armas heroicas y un Vanguard renovado",
-      "juego": "Warhammer 40,000: Space Marine 2",
-      "etiqueta": "#SpaceMarine2",
-      "imagen": "https://cdn.focus-home.com/fhi-fastforward-admin/resources/games/warhammer-40000-space-marine-2/images/26112026_a351387ffdb541d6897b6cdf2fe59dc0.jpeg",
-      "contenido": "Focus Entertainment y Saber Interactive publicaron la actualización Decimation (parche 16.0) de Warhammer 40,000: Space Marine 2. Es gratuita y ya está disponible en PS5, Xbox Series X|S y PC.\n\nLa novedad principal es Weekly Clash, un modo PvP con reglas que rotan: partidas con una sola clase, con una sola arma o con granadas casi ilimitadas. El modo Asedio contra el Caos suma un nuevo sector con las oleadas 11 a 15, y llegan seis armas heroicas: Omnissian Axe, Bolt Rifle, Las Fusil, Plasma Incinerator, Heavy Bolt Pistol y Heavy Bolter. También hay cuatro cascos heroicos que se desbloquean con logros.\n\nLa clase Vanguard recibe un rediseño con cancelación de ataques, patadas a corta distancia y una mecánica de venganza, además de cambios en su gancho y en su árbol de habilidades. Quienes tengan el Season Pass 3 ya pueden usar dos paquetes cosméticos: Deathwatch Champion y Mortifactors.\n\nDos años después de su estreno, el juego sigue recibiendo contenido gratis de peso.",
-      "fuentes": [
-        {
-          "nombre": "Focus Entertainment",
-          "url": "https://www.focus-entmt.com/en/news/warhammer-40000-space-marine-2s-decimation-update-is-out"
-        },
-        {
-          "nombre": "Steam (notas del parche 16.0)",
-          "url": "https://store.steampowered.com/news/app/2183900/view/685271704309596216"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-dawn-of-war-iv-demo-painter-steam",
-      "fecha": "2026-11-27",
-      "titulo": "Dawn of War IV lanza gratis su demo del pintor en Steam, a una semana del estreno",
-      "juego": "Warhammer 40,000: Dawn of War IV",
-      "etiqueta": "#DawnOfWarIV",
-      "imagen": "",
-      "contenido": "Deep Silver y King Art Games pusieron en Steam una demo gratuita de Warhammer 40,000: Dawn of War IV dedicada solo al editor de pintura. No trae batallas, pero sí permite personalizar los colores de unidades de las cuatro facciones del juego, y lo que crees se puede pasar al juego completo.\n\nEl estudio lo presenta como el pintor más completo de la historia de Dawn of War, una función con mucho peso para los fans de Warhammer que llevan años pintando miniaturas de verdad. También se pueden compartir los diseños de ejército con otros jugadores mediante códigos.\n\nEl juego completo de estrategia en tiempo real llega a PC el 3 de diciembre, después de un retraso de dos meses anunciado en agosto. La demo sirve para ir preparando tu ejército antes del estreno y, de paso, para comprobar cómo corre en tu equipo.\n\n¿Ya tienes en mente los colores de tu capítulo?",
-      "fuentes": [
-        {
-          "nombre": "Steam (noticia oficial)",
-          "url": "https://store.steampowered.com/news/app/2272360/view/696530703376975318"
-        },
-        {
-          "nombre": "Simulation Daily",
-          "url": "https://simulationdaily.com/news/today-in-gaming-news-november-26-2026/"
-        },
-        {
-          "nombre": "Game Developer (comunicado)",
-          "url": "https://www.gamedeveloper.com/press-release/dawn-of-war-iv-now-launches-on-december-3"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-cities-skylines-2-actualizacion-gratis-2-diciembre",
-      "fecha": "2026-11-27",
-      "titulo": "Cities: Skylines II tendrá una actualización gratis con cuatro biomas el 2 de diciembre",
-      "juego": "Cities: Skylines II",
-      "etiqueta": "#CitiesSkylines2",
-      "imagen": "https://images.ctfassets.net/u73tyf0fa8v1/YifPr5O2fk7FHU6bu2zWD/1b506f16b2a51425f4002359f56bcc41/CITIES_SKYLINESII_2023KEYART_MASTER_1.1_CLEAN21.webp",
-      "contenido": "Paradox detalló la actualización gratuita que acompañará a Park Adventures, la expansión de Cities: Skylines II hecha por Iceflake Studios. Las dos llegan el 2 de diciembre a PC, PS5 y Xbox Series X|S.\n\nLa actualización gratis añade cuatro biomas al editor de recursos (alpino, árido, mediterráneo y tropical), con árboles y plantas nuevas como bambú, cerezos, olivos y cactus saguaro. También trae vallas personalizables, nuevas superficies como ladrillo o piedra y objetos de campamento.\n\nEl ocio de la ciudad gana más control: los paneles mostrarán la capacidad y el atractivo de cada lugar, y habrá avisos cuando un sitio no tenga visitas, esté lleno o necesite mantenimiento. Además, la pestaña de parques se desbloquea antes (en el hito 2 en vez del 4), se podrán crear líneas de transporte con un solo vehículo, el reescalado por defecto pasa a FSR 3 y vuelve el soporte para FSR 4.\n\nPark Adventures, la parte de pago, se centra en zoológicos, parques temáticos y distritos de ocio.",
-      "fuentes": [
-        {
-          "nombre": "Paradox Interactive",
-          "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/news/park-adventures-free-update"
-        },
-        {
-          "nombre": "ConsolePCGaming",
-          "url": "https://consolepcgaming.com/cities-skylines-iis-free-update-will-add-4-biomes-and-new-city-tools-on-dec-2/"
         }
       ]
     }
