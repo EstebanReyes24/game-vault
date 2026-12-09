@@ -1,6 +1,94 @@
 {
-  "actualizado": "2026-12-08T10:47:39Z",
+  "actualizado": "2026-12-09T11:01:24Z",
   "borradores": [
+    {
+      "id": "2026-12-09-bafta-games-awards-2027-longlist-gta-vi",
+      "fecha": "2026-12-09",
+      "titulo": "GTA VI encabeza la lista larga de los BAFTA Games Awards 2027 con 12 menciones",
+      "juego": "Grand Theft Auto VI",
+      "etiqueta": "#BAFTA",
+      "imagen": "",
+      "contenido": "La Academia Británica (BAFTA) publicó la lista larga de sus premios de videojuegos de 2027: 60 títulos repartidos en 17 categorías, escogidos por más de 1.700 miembros entre 252 juegos lanzados del 15 de noviembre de 2025 al 19 de noviembre de 2026.\n\nGrand Theft Auto VI es el gran protagonista con 12 menciones, incluidas Mejor Juego, Juego Británico, Narrativa, Música y tres actuaciones de su reparto. Le siguen 007 First Light con 11 y Star Wars: Galactic Racer con 10. La carrera por Mejor Juego la completan Big Walk, The Blood of Dawnwalker, Call of Duty: Modern Warfare 4, Control Resonant, Forza Horizon 6, Mixtape y Resident Evil Requiem.\n\nNintendo se queda fuera de la categoría principal. El remake de Ocarina of Time aparece en varios apartados técnicos y artísticos, pero las reglas de BAFTA no permiten que un remake compita por Mejor Juego. Pokémon Pokopia, por su parte, entra en Juego Familiar y Multijugador.\n\nLos nominados finales se conocerán el 11 de marzo de 2027 y la ceremonia será el 14 de abril en Londres. ¿Ves a GTA VI llevándose el premio gordo o crees que habrá sorpresa?",
+      "fuentes": [
+        {
+          "nombre": "MCV/DEVELOP (comunicado de BAFTA)",
+          "url": "https://mcvuk.com/business-news/industry-news-bafta-announces-2027-bafta-games-awards-longlist/"
+        },
+        {
+          "nombre": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29715/gta-6-leads-2027-bafta-games-awards-longlist-with-12-entries"
+        },
+        {
+          "nombre": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-camouflaj-vuelve-estudio-independiente",
+      "fecha": "2026-12-09",
+      "titulo": "Camouflaj, el estudio de Batman: Arkham Shadow, vuelve como independiente tras salir de Meta",
+      "juego": "Batman: Arkham Shadow",
+      "etiqueta": "#Camouflaj",
+      "imagen": "",
+      "contenido": "Camouflaj, el equipo de Seattle detrás de Iron Man VR y Batman: Arkham Shadow, está de regreso como estudio independiente. Lo anunció su fundador, Ryan Payton, durante el VR Games Showcase del 8 de diciembre, casi un año después de que los recortes de Meta en enero dejaran al estudio prácticamente sin vida y a él mismo fuera de la empresa.\n\nSegún Payton, el nuevo Camouflaj lleva trabajando en silencio desde abril, ya suma más de 30 personas y consiguió que Meta le cediera el nombre del estudio. Su primer proyecto en esta etapa es la versión para Meta Quest 3 de Lumines Arise, el juego de puzles musicales, que llega el 14 de diciembre y será la primera vez de la saga en visores autónomos.\n\nEl estudio dice tener varios proyectos en marcha, algunos todavía con Meta como socio, y que combinará un juego propio de corte más creativo con encargos que le den estabilidad. Por ahora no quiere enseñar más.\n\nEs una buena noticia en un año duro para la realidad virtual: Within, el estudio de Supernatural, también se reabrió como independiente en octubre.",
+      "fuentes": [
+        {
+          "nombre": "9to5Google",
+          "url": "https://9to5google.com/2026/12/08/batman-arkham-shadows-developer-returns-plus-20-more-announcements-from-the-vr-games-showcase/"
+        },
+        {
+          "nombre": "Vertical Slice",
+          "url": "https://www.verticalslice.news/batman-arkham-shadow-developer-camouflaj-reborn-after-being-left-for-dead-by-meta/"
+        },
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/camouflaj-returns-as-independent-studio"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-cyberpunk-2077-parche-2-51-switch-2-mods",
+      "fecha": "2026-12-09",
+      "titulo": "Cyberpunk 2077 recibe el parche 2.51: más de 70 mods nuevos y mejoras para Switch 2",
+      "juego": "Cyberpunk 2077",
+      "etiqueta": "#Cyberpunk2077",
+      "imagen": "",
+      "contenido": "CD Projekt Red lanzó el 8 de diciembre el parche 2.51 de Cyberpunk 2077 en PC, Mac, PS5, Xbox Series X|S y Nintendo Switch 2. No trae contenido nuevo grande, pero sí bastantes ajustes para quienes siguen recorriendo Night City.\n\nLo más llamativo está en los mods: el estudio suma más de 70 nuevos al sistema oficial, mejora el soporte entre plataformas y corrige errores del menú y de descarga, como el código 15023. El botón para borrar los datos de mods, que antes solo existía en Switch 2, llega al resto de versiones.\n\nEn jugabilidad, el cuchillo Boar Carver pasa a ser un arma icónica con efecto propio, y se limita la cadencia de disparo al usar dos armas a la vez, además de arreglar fallos de animación de ese modo. También hay correcciones en misiones como Clampdown, Freedom, Nitro y Welcome to Paradise.\n\nEn Switch 2, la actualización aplica optimizaciones de rendimiento y soluciona un cierre inesperado con perfiles que tienen caracteres especiales en el nombre. ¿Sigues jugando Cyberpunk o ya lo dejaste atrás?",
+      "fuentes": [
+        {
+          "nombre": "CD Projekt Red (oficial)",
+          "url": "https://www.cyberpunk.net/en/news/52183/patch-2-51-hits-cyberpunk-2077-across-all-platforms"
+        },
+        {
+          "nombre": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/cyberpunk-2077-update-improves-switch-2-performance-here-are-the-full-patch-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-pokemon-pokopia-dazzling-decorations-version-3",
+      "fecha": "2026-12-09",
+      "titulo": "Pokémon Pokopia estrena hoy su segunda expansión y la actualización gratuita 3.0.0",
+      "juego": "Pokémon Pokopia",
+      "etiqueta": "#Pokopia",
+      "imagen": "",
+      "contenido": "Pokémon Pokopia, el simulador de vida de Game Freak y Koei Tecmo para Switch 2, recibe este 9 de diciembre dos novedades a la vez: la segunda parte de su pase de expansión, llamada Dazzling Decorations, y la versión 3.0.0, que es gratis para todos.\n\nLa expansión de pago gira alrededor de la moda. Los Pokémon pueden llevar accesorios en la cabeza, la espalda o la cola, algo que además sube su nivel de comodidad. Aparece Galcremie, una Alcremie cubierta de dulces que hace de asesora de estilo y te cuenta qué está de moda, y hay retos de fotos con tendencias, escenarios para decorar y muebles nuevos. Es la segunda de las tres partes del pase.\n\nLa actualización gratuita mejora sobre todo el modo foto: el límite pasa de 80 a 200 imágenes, se pueden añadir marcos y pegatinas después de tomarlas y llega una cámara dron para buscar ángulos distintos. También incluye una búsqueda de objetos que te guía a lugares donde ya encontraste cada ítem.\n\nCoincide con un buen momento para el juego, que acaba de entrar en la lista larga de los BAFTA en tres categorías.",
+      "fuentes": [
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-details-new-features-version-3-0-0-update"
+        },
+        {
+          "nombre": "God is a Geek",
+          "url": "https://godisageek.com/2026/12/pokemon-pokopia-update-3-0-0-drone-camera/"
+        },
+        {
+          "nombre": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-0-here-are-the-full-patch-notes"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-bonfire-studios-cierra-arkheron-31-diciembre",
       "fecha": "2026-12-08",
@@ -815,75 +903,6 @@
         {
           "nombre": "Gaming Route",
           "url": "https://gamingroute.com/free-games-december-2026/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-28-silksong-sea-of-sorrow-11-diciembre",
-      "fecha": "2026-11-28",
-      "titulo": "Silksong: Sea of Sorrow llega gratis el 11 de diciembre y nace Team Cherry Presents",
-      "juego": "Hollow Knight: Silksong",
-      "etiqueta": "#Silksong",
-      "imagen": "",
-      "contenido": "Ya hay fecha: Sea of Sorrow, la primera gran expansión de Hollow Knight: Silksong, saldrá el 11 de diciembre y será gratuita para todos los que tengan el juego. Team Cherry lo confirmó en su blog oficial tras el directo Cherry Time del 27 de noviembre, donde explicó que Hornet navegará por encima y por debajo del océano de Pharloom, visitando islas, fuertes y cavernas profundas. La banda sonora nueva vuelve a estar a cargo de Christopher Larkin.\n\nEl estudio australiano no se quedó ahí. También presentó Team Cherry Presents, un sello con el que apoyará juegos de estudios amigos. Los tres primeros son Blokkan: Secret of the Walking City, Radio Rain y The Botanist and the Translator, aunque por ahora no hay fechas ni plataformas. Además, el equipo suma un cuarto integrante: Huy Le, que ya ayudó con los ports de Silksong y funciones como el autoguardado, será director técnico y dará soporte a esos proyectos.\n\nPara un estudio que tardó años en sacar Silksong, tener una expansión gratis lista en menos de dos semanas es una sorpresa agradable. ¿Ustedes la van a jugar el mismo día o esperan a terminar la aventura principal?",
-      "fuentes": [
-        {
-          "nombre": "Team Cherry (blog oficial)",
-          "url": "https://www.teamcherry.com.au/blog/its-cherry-time"
-        },
-        {
-          "nombre": "VideoGamer",
-          "url": "https://www.videogamer.com/news/hollow-knight-silksong-sea-of-sorrow-release-date/"
-        },
-        {
-          "nombre": "Screen Rant",
-          "url": "https://screenrant.com/hollow-knight-silksong-sea-sorrow-release-date-december/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-28-marvelous-retiro-anticipado-65-empleos",
-      "fecha": "2026-11-28",
-      "titulo": "Marvelous, creadora de Story of Seasons y Rune Factory, busca recortar 65 empleos",
-      "juego": "Story of Seasons: Grand Bazaar",
-      "etiqueta": "#Marvelous",
-      "imagen": "",
-      "contenido": "Marvelous, la editora japonesa detrás de Story of Seasons y Rune Factory, anunció el 27 de noviembre un programa de retiro anticipado voluntario con el que quiere reducir su plantilla en 65 personas. El recorte afecta a su negocio de juegos de consola, es decir, los títulos de precio completo que no son para móviles ni juegos como servicio.\n\nSegún el comunicado de la empresa, el mercado ha cambiado: los proyectos son cada vez más grandes y tardan más en desarrollarse, así que busca un modelo más flexible que combine el desarrollo interno con la subcontratación. Las solicitudes estarán abiertas del 14 de diciembre al 8 de enero de 2027, tanto para empleados fijos como para contratados, y quienes se acojan saldrán antes del 31 de marzo. Recibirán un pago especial único y ayuda para buscar empleo si la piden. La compañía calcula un costo de unos 220 millones de yenes (alrededor de 1,4 millones de dólares).\n\nMarvelous insiste en que las consolas siguen siendo uno de sus negocios principales y no ha dicho que ningún juego en desarrollo se vea afectado. Aun así, es otra señal de que la presión por costos que vive la industria también llega a los estudios japoneses medianos.",
-      "fuentes": [
-        {
-          "nombre": "Marvelous (comunicado oficial)",
-          "url": "https://corp.marv.jp/img/261127_career_transition.pdf"
-        },
-        {
-          "nombre": "AUTOMATON WEST",
-          "url": "https://automaton-media.com/en/news/developer-marvelous-seeking-65-voluntary-resignations-as-it-restructures-its-console-game-business/"
-        },
-        {
-          "nombre": "VGC",
-          "url": "https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-28-pokemon-go-champions-celebration-8-diciembre",
-      "fecha": "2026-11-28",
-      "titulo": "Pokémon GO y Pokémon Champions se unen del 8 al 14 de diciembre con incursiones y regalos",
-      "juego": "Pokémon GO",
-      "etiqueta": "#PokemonGO",
-      "imagen": "",
-      "contenido": "Pokémon GO celebrará a Pokémon Champions con un evento especial que irá del 8 de diciembre a las 10:00 al 14 de diciembre a las 20:00, hora local. La idea es conectar los dos juegos: si mandas a Pokémon HOME un Pokémon atrapado en GO y luego lo envías de visita a Champions, recibirás un regalo en el buzón de este último.\n\nDurante esos días habrá incursiones temáticas: Bagon, Litten y Frigibax en las de una estrella; Raichu, Garchomp y Rillaboom en las de tres; y legendarios como Latias, Latios, Heatran y Regieleki en las de cinco, algunos con fondos especiales exclusivos del evento. También aparecerán más Charmander, Starly y Grookey en estado salvaje, y Kecleon en las PokéParadas.\n\nEl evento trae un GO Pass gratuito con bonificaciones por rango: más energía para transferir a HOME, caramelos dobles por captura y 3.000 puntos de experiencia extra por incursión. Hay versión Deluxe por 4,99 dólares con más recompensas. Es una buena excusa para quienes juegan competitivo en Champions y quieren sacarle provecho a su colección de GO.",
-      "fuentes": [
-        {
-          "nombre": "Pokémon GO (blog oficial)",
-          "url": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026"
-        },
-        {
-          "nombre": "Gamers Heroes",
-          "url": "https://www.gamersheroes.com/gaming-news/pokemon-go-pokemon-champions-celebration-event-beginning-december-8/"
-        },
-        {
-          "nombre": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/pokemon-champions-x-pokemon-go-collab-taking-place-next-month"
         }
       ]
     }
