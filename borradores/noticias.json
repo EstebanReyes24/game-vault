@@ -1,6 +1,121 @@
 {
-  "actualizado": "2026-12-10T10:51:50Z",
+  "actualizado": "2026-12-11T10:46:52Z",
   "borradores": [
+    {
+      "id": "2026-12-11-gta-vi-juego-del-ano-the-game-awards-2026",
+      "fecha": "2026-12-11",
+      "titulo": "GTA VI gana el Juego del Año en The Game Awards 2026 y se lleva ocho premios",
+      "juego": "Grand Theft Auto VI",
+      "etiqueta": "#TGA2026",
+      "imagen": "",
+      "contenido": "No hubo sorpresa en la categoría más grande de la noche: Grand Theft Auto VI fue elegido Juego del Año en The Game Awards 2026. El título de Rockstar competía contra pesos pesados como Resident Evil Requiem, 007 First Light, Phantom Blade Zero, Control Resonant y el remake de The Legend of Zelda: Ocarina of Time.\n\nGTA VI cerró la gala con ocho galardones de nueve nominaciones. Además del premio mayor, ganó Mejor Dirección, Mejor Narrativa, Mejor Actuación, Mejor Banda Sonora, Mejor Diseño de Audio, Mejor Acción/Aventura y el voto del público (Player's Voice). La única categoría que se le escapó fue Dirección de Arte, que fue para el remake de Ocarina of Time.\n\nEl resultado confirma lo que ya venían diciendo la crítica y las ventas: GTA VI fue el gran fenómeno del año. Pero también deja una conversación interesante sobre cuánto espacio dejan estos premios para los juegos más pequeños cuando llega un gigante de este tamaño.\n\n¿Se lo merecía o le habrían dado el premio a otro de los nominados?",
+      "fuentes": [
+        {
+          "nombre": "VGC",
+          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+        },
+        {
+          "nombre": "Beebom",
+          "url": "https://beebom.com/gta-6-wins-game-of-the-year-at-the-game-awards-2026/"
+        },
+        {
+          "nombre": "TheGamer",
+          "url": "https://www.thegamer.com/gta-6-the-game-awards-2026-tga-game-of-the-year-goty-winner/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-witcher-4-trailer-tga-lady-gaga-cintra",
+      "fecha": "2026-12-11",
+      "titulo": "The Witcher 4 muestra nuevo tráiler: Lady Gaga, Cintra y el regreso de Iorveth",
+      "juego": "The Witcher 4",
+      "etiqueta": "#TheWitcher4",
+      "imagen": "",
+      "contenido": "CD Projekt Red cumplió lo prometido y llevó The Witcher 4 a The Game Awards 2026 con un nuevo tráiler cinemático. Ciri sigue siendo la protagonista, pero esta vez el foco estuvo en el reparto: el avance presenta a Cintra, la tierra natal de Ciri, como una de las nuevas regiones del juego.\n\nEntre los personajes nuevos destaca Aurelia Vanderhoff, gobernadora de Cintra, interpretada por Lady Gaga. También aparecen Zayin, un brujo de la Escuela del Grifo al que da vida Travis Fimmel (Vikings), y el rey Tankred de Kovir, con Matthew Lewis, el Neville de Harry Potter. Para los veteranos hay premio: Iorveth, el líder elfo de The Witcher 2 que no apareció en la tercera entrega, regresa. Geralt también hace acto de presencia.\n\nEl estudio mantiene 2028 como ventana de lanzamiento, y PlayStation lo incluyó en su resumen de juegos que llegarán a PS5. Todavía falta mucho, pero el tráiler deja claro que CD Projekt quiere apostar fuerte por la historia y por caras conocidas.\n\n¿Les emociona más ver a Iorveth o el fichaje de Lady Gaga?",
+      "fuentes": [
+        {
+          "nombre": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/"
+        },
+        {
+          "nombre": "TheGamer",
+          "url": "https://www.thegamer.com/the-witcher-4-trailer-lady-gaga/"
+        },
+        {
+          "nombre": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-bioshock-memento-mori-y-remake-2028",
+      "fecha": "2026-12-11",
+      "titulo": "BioShock vuelve por partida doble: Memento Mori y un remake del original para 2028",
+      "juego": "BioShock",
+      "etiqueta": "#BioShock",
+      "imagen": "",
+      "contenido": "Después de años de silencio y reportes de problemas en su desarrollo, 2K por fin enseñó el futuro de BioShock en The Game Awards 2026. El nuevo juego se llama BioShock Memento Mori y lo desarrolla Lightkeeper, el estudio dirigido por Rod Fergusson. Por ahora solo hay un teaser, sin fecha ni plataformas confirmadas, pero 2K lo presenta como el próximo gran capítulo de la saga.\n\nLa otra sorpresa fue un remake completo del primer BioShock, reconstruido desde cero por Certain Affinity, estudio que colaboró en Halo Infinite. Volveremos a Rapture con plásmidos, Splicers y la llave inglesa de siempre, pero con zonas nuevas. Su lanzamiento está previsto para principios de 2028.\n\nAdemás, en Xbox ya está disponible BioShock: Legacy Collection, una actualización gratuita para quienes tienen BioShock: The Collection, con mejoras de hasta 4K y 60 fps en Series X|S, y que también está en Game Pass.\n\nTras tanto tiempo en el limbo, ¿qué les ilusiona más: volver a Rapture o ver qué trae Memento Mori?",
+      "fuentes": [
+        {
+          "nombre": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/"
+        },
+        {
+          "nombre": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/"
+        },
+        {
+          "nombre": "Neowin",
+          "url": "https://www.neowin.net/news/bioshock-memento-mori-unveiled-by-2k-and-developer-lightkeeper/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-kotor-remake-reaparece-trailer-tga",
+      "fecha": "2026-12-11",
+      "titulo": "El remake de Star Wars: KOTOR reaparece con tráiler y confirma Switch 2 y Xbox",
+      "juego": "Star Wars: Knights of the Old Republic Remake",
+      "etiqueta": "#KOTOR",
+      "imagen": "",
+      "contenido": "Muchos lo daban por muerto, pero el remake de Star Wars: Knights of the Old Republic sigue vivo. Saber Interactive, en colaboración con Lucasfilm Games, lo mostró en The Game Awards 2026 con su primer tráiler real, horas después de que el video se filtrara por accidente en la tienda de Xbox.\n\nEl avance es mayormente cinemático, pero deja ver combate en tiempo real con una pausa táctica para planear habilidades de la Fuerza y coordinar a los compañeros. Aparecen personajes clásicos como Bastila Shan, Carth Onasi, HK-47 y Darth Malak. Jennifer Hale vuelve a dar voz a Bastila, y el protagonista tendrá las voces de Ben Starr y Alix Wilton Regan.\n\nEl juego ahora llegará a PS5, Xbox Series X|S, Nintendo Switch 2 y PC, aunque la fecha sigue sin anunciarse. Recordemos que se anunció en 2021 como proyecto para PS5 y PC, se pausó en 2022 y desde entonces casi no se sabía nada.\n\n¿Les convence el cambio a combate en tiempo real o preferían el sistema por turnos del original?",
+      "fuentes": [
+        {
+          "nombre": "Game Informer",
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/update-first-trailer-for-star-wars-knights-of-the-old-republic"
+        },
+        {
+          "nombre": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21916-star-wars-knights-old-republic-remake-trailer"
+        },
+        {
+          "nombre": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-simpsons-hit-and-run-vuelve-verano-2027",
+      "fecha": "2026-12-11",
+      "titulo": "The Simpsons: Hit & Run vuelve en verano de 2027 de la mano de Beenox",
+      "juego": "The Simpsons: Hit & Run",
+      "etiqueta": "#HitAndRun",
+      "imagen": "",
+      "contenido": "Uno de los juegos más pedidos por los fans por fin es oficial. Activision anunció en The Game Awards 2026 el regreso de The Simpsons: Hit & Run, el clásico de conducción en mundo abierto de 2003, y lo desarrolla Beenox, el estudio detrás de Crash Team Racing Nitro-Fueled.\n\nLa nueva versión llegará en verano de 2027 a PS5, Xbox Series X|S, Nintendo Switch 2 y PC. Según lo mostrado, vuelve todo lo que hizo especial al original: recorrer Springfield al volante, las misiones con la familia Simpson y personajes favoritos, y una historia con una conspiración de fondo.\n\nEl anuncio pone fin a meses de dudas, después de que se reportara que un proyecto relacionado había sido cancelado. Aunque Activision pertenece a Microsoft, de momento no se ha confirmado que llegue a Game Pass.\n\n¿Cuántas horas le echaron al original destrozando Springfield?",
+      "fuentes": [
+        {
+          "nombre": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-is-real-out-on-ps5-in-summer-2027"
+        },
+        {
+          "nombre": "Neowin",
+          "url": "https://www.neowin.net/news/the-simpsons-hit--run-remaster-is-officially-coming-in-summer-2027/"
+        },
+        {
+          "nombre": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-tencent-invierte-448-millones-ubisoft-vantage",
       "fecha": "2026-12-10",
@@ -849,75 +964,6 @@
         {
           "nombre": "Gematsu",
           "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-monster-hunter-wilds-switch-2-precarga-4-diciembre",
-      "fecha": "2026-11-30",
-      "titulo": "Monster Hunter Wilds llega a Switch 2 este viernes 4 de diciembre y ya se puede precargar",
-      "juego": "Monster Hunter Wilds",
-      "etiqueta": "#MonsterHunter",
-      "imagen": "",
-      "contenido": "La espera ya se cuenta en días: Monster Hunter Wilds aterriza en Nintendo Switch 2 este viernes 4 de diciembre, la fecha que Capcom confirmó en septiembre, y la precarga en la eShop ya está abierta. El juego incluso se coló entre lo más vendido de la tienda de Switch 2 durante el fin de semana, antes de salir.\n\nEsta versión no llega recortada en contenido: trae todas las actualizaciones gratuitas que ha recibido el juego en otras plataformas, incluida la zona social Grand Hub, el monstruo Lagiacrus y la colaboración con Final Fantasy XIV. Además tendrá juego cruzado completo con PC, PlayStation 5 y Xbox Series, y partidas locales inalámbricas de hasta cuatro cazadores. La edición estándar cuesta 39,99 dólares en la eShop y existe una Gold Edition de 79,99 dólares.\n\nCapcom también confirmó que la expansión Ascendance llegará a Switch 2 en 2027, así que quien empiece ahora tendrá tiempo de sobra para prepararse.\n\nEs una de las pruebas más exigentes que ha tenido la consola de Nintendo hasta ahora. ¿Lo van a jugar en Switch 2 o se quedan con la versión que ya tienen?",
-      "fuentes": [
-        {
-          "nombre": "Capcom (comunicado oficial)",
-          "url": "https://www.capcom.co.jp/ir/english/news/html/e260910.html"
-        },
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/09/monster-hunter-wilds-for-switch-2-launches-december-4"
-        },
-        {
-          "nombre": "Nintendo Everything",
-          "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-november-29-2026/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-thief-dark-project-remastered-3-diciembre",
-      "fecha": "2026-11-30",
-      "titulo": "Thief: The Dark Project Remastered sale el 3 de diciembre con una campaña nueva",
-      "juego": "Thief: The Dark Project",
-      "etiqueta": "#Thief",
-      "imagen": "",
-      "contenido": "Uno de los padres del sigilo vuelve esta semana. Thief: The Dark Project Remastered, a cargo de Nightdive Studios y publicado por Atari, sale el miércoles 3 de diciembre en PC (Steam, GOG y Epic) y consolas, con ediciones físicas para PlayStation 5 y Nintendo Switch 2. En PC la edición estándar cuesta 29,99 dólares y la Deluxe, 34,99.\n\nEl paquete incluye el juego original de 1998 junto al contenido de Thief Gold, todo corriendo en el motor KEX de Nightdive, el mismo que ha usado en sus remasters de clásicos de PC. Suma selector de misiones, rueda de objetos, tres niveles de dificultad por misión y soporte para campañas personalizadas en PC.\n\nLo más llamativo es The Tarnished Mirror, una campaña narrativa totalmente nueva hecha por los creadores de la expansión fan Thief: The Black Parade. Se sitúa entre el primer Thief y Thief II: The Metal Age y añade facciones, escenarios nuevos y un toque de horror lovecraftiano.\n\nPara muchos jugadores jóvenes será la primera oportunidad de jugar a Garrett sin pelearse con parches. ¿Se animan a volver a las sombras?",
-      "fuentes": [
-        {
-          "nombre": "Atari (página oficial)",
-          "url": "https://atari.com/products/thief-the-dark-project-remastered"
-        },
-        {
-          "nombre": "GamingOnLinux",
-          "url": "https://www.gamingonlinux.com/2026/11/thief-the-dark-project-remastered-launches-december-3-with-pre-orders-up/"
-        },
-        {
-          "nombre": "Xbox Wire",
-          "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-outer-worlds-2-side-effects-guaranteed-2-diciembre",
-      "fecha": "2026-11-30",
-      "titulo": "The Outer Worlds 2 estrena mañana su primera expansión, Side Effects Guaranteed",
-      "juego": "The Outer Worlds 2",
-      "etiqueta": "#TheOuterWorlds2",
-      "imagen": "",
-      "contenido": "Diciembre arranca con contenido nuevo para dos juegos de Xbox. El más esperado es Side Effects Guaranteed, la primera expansión de The Outer Worlds 2, que Obsidian lanza el miércoles 2 de diciembre en PC, PlayStation 5 y Xbox Series por 14,99 dólares. Viene incluida en la Premium Edition y en la Premium Upgrade Edition.\n\nSe trata de la primera de dos partes de la expansión: abre una región nueva llamada Elysium Valley y sube el límite de nivel, así que da motivos para retomar la partida a quien ya terminó la campaña principal.\n\nUn día antes, el 1 de diciembre, Minecraft Dungeons 2 recibe su DLC The Humblers Awaken, incluido en la Deluxe Edition y también a la venta por separado, junto con una actualización gratuita para todos los jugadores del juego base.\n\nAmbos lanzamientos los confirmaron las cuentas oficiales de cada juego. ¿Alguien sigue con su partida de The Outer Worlds 2 o esperaban justo esto para volver?",
-      "fuentes": [
-        {
-          "nombre": "The Outer Worlds (cuenta oficial)",
-          "url": "https://x.com/OuterWorlds/status/2120216712876593191"
-        },
-        {
-          "nombre": "Minecraft Dungeons (cuenta oficial)",
-          "url": "https://x.com/dungeonsgame/status/2122050456977281438"
-        },
-        {
-          "nombre": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/11/xbox-is-releasing-two-first-party-expansions-in-december-2026"
         }
       ]
     }
