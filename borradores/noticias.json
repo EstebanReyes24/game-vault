@@ -1,6 +1,71 @@
 {
-  "actualizado": "2026-12-13T10:51:26Z",
+  "actualizado": "2026-12-14T10:51:47Z",
   "borradores": [
+    {
+      "id": "2026-12-14-path-of-exile-2-record-steam-1-0",
+      "fecha": "2026-12-14",
+      "titulo": "Path of Exile 2 rompe su récord en Steam con más de 682.000 jugadores tras su versión 1.0",
+      "juego": "Path of Exile 2",
+      "etiqueta": "#PathOfExile2",
+      "imagen": "",
+      "contenido": "Path of Exile 2 salió del acceso anticipado con el pie derecho. La versión 1.0 del RPG de acción de Grinding Gear Games llegó el 11 de diciembre a PC, PS5 y Xbox Series, y el domingo 13 alcanzó un pico de 682.105 jugadores simultáneos en Steam. Esa cifra supera con holgura el récord que marcó al estrenarse en acceso anticipado en diciembre de 2024, de unos 578.000, y lo coloca entre los 20 juegos con más jugadores a la vez en la historia de la plataforma, según SteamDB.\n\nKakao Games, que distribuye el juego en Corea, añadió el 14 de diciembre que, sumando todos sus servicios, el título llegó a 958.000 jugadores simultáneos. Se queda cerca del millón que el director Jonathan Rogers había dicho que le encantaría superar.\n\nEl salto tiene explicación: la 1.0 completa la campaña con los actos 5 y 6, suma 24 zonas y 18 jefes únicos nuevos, más de 120 tipos de objetos base y dos clases nuevas, el Duelista y la Sombra.\n\nDos años de acceso anticipado parecen haber valido la pena. ¿Ya volvieron a Wraeclast o esperan a que bajen las colas?",
+      "fuentes": [
+        {
+          "nombre": "Insider Gaming",
+          "url": "https://insider-gaming.com/path-of-exile-2-surpasses-682k-steam-players-with-1-0-launch/"
+        },
+        {
+          "nombre": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29952/path-of-exile-2-hits-958000-global-concurrent-players-following-official-launch"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-marathon-cryo-archive-pve-15-diciembre-mapa-marzo",
+      "fecha": "2026-12-14",
+      "titulo": "Marathon lleva Cryo Archive al PvE el 15 de diciembre y prepara un mapa nuevo para marzo",
+      "juego": "Marathon",
+      "etiqueta": "#Marathon",
+      "imagen": "",
+      "contenido": "Bungie sigue moviendo ficha con Marathon. A partir del 15 de diciembre, Cryo Archive, el mapa de endgame del shooter de extracción, estará disponible en el modo Expeditions como experiencia totalmente PvE. El estudio dice que lo retocó a fondo para esta versión, con retos nuevos dentro de la bóveda helada de la nave generacional. Así, quienes prefieren no lidiar con otros equipos podrán explorarlo sin presión.\n\nEn su blog de Steam, Bungie también adelantó la gran actualización de marzo de 2027. Traerá un mapa nuevo, todavía sin nombre, ubicado en Tau Ceti IV, que según el equipo apuesta más por lo «alienígena y raro». Llegará con eventos, objetivos de equipo, enemigos y una prueba de desafío nuevos, además de árboles de mejoras para personalizar los Shells. Otro cambio importante: una extracción fallida ya no reiniciará a cero el progreso del Shell.\n\nEste anuncio llega una semana después del estreno de Symbiosis, la actualización que abrió Expeditions como primer modo PvE. ¿Le darán otra oportunidad a Marathon con este enfoque más cooperativo?",
+      "fuentes": [
+        {
+          "nombre": "Bungie (Steam)",
+          "url": "https://store.steampowered.com/news/app/3065800/view/669510373894784024?l=english"
+        },
+        {
+          "nombre": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/"
+        },
+        {
+          "nombre": "Console PC Gaming",
+          "url": "https://consolepcgaming.com/marathon-will-add-cryo-archive-on-dec-15-and-expand-deathmatch/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-escape-from-tarkov-servidores-caidos-compensacion",
+      "fecha": "2026-12-14",
+      "titulo": "Escape from Tarkov sigue sin servidores tras alargar su mantenimiento de forma indefinida",
+      "juego": "Escape from Tarkov",
+      "etiqueta": "#Tarkov",
+      "imagen": "",
+      "contenido": "Los jugadores de Escape from Tarkov llevan más de un día sin poder entrar. Battlestate Games apagó los servidores el 13 de diciembre, hacia las 17:00 UTC, para un mantenimiento que debía durar unas seis horas. Poco antes de que terminara ese plazo, el estudio anunció que lo extendía de forma indefinida.\n\nSegún el comunicado oficial, durante el mantenimiento vieron que hacían falta medidas adicionales para que el juego funcione bien cuando vuelva. Battlestate pidió disculpas y prometió que todos los jugadores recibirán una compensación por el tiempo sin servicio, aunque todavía no ha dicho en qué consistirá ni cuándo llegará. Tampoco hay hora para el regreso: la empresa solo indicó que reabrirá cuando esté segura de que todo funciona y que publicará un aviso al terminar.\n\nEl estudio no ha explicado la causa del problema, así que conviene tomar con pinzas las teorías que circulan en redes. Para un juego que vive de su economía y del progreso de cada partida, un apagón así pesa. ¿Qué esperan de la compensación?",
+      "fuentes": [
+        {
+          "nombre": "Escape from Tarkov (X oficial)",
+          "url": "https://x.com/tarkov/status/2132226278669603001"
+        },
+        {
+          "nombre": "Insider Gaming",
+          "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/"
+        },
+        {
+          "nombre": "Power Up Gaming",
+          "url": "https://powerupgaming.co.uk/2026/12/14/every-escape-from-tarkov-player-will-get-compensation-for-server-downtime/"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-007-first-light-5-millones-switch-2-18-marzo",
       "fecha": "2026-12-13",
@@ -858,105 +923,6 @@
         {
           "nombre": "Simulation Daily",
           "url": "https://simulationdaily.com/news/today-in-gaming-news-december-3-2026"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-marvels-iron-man-ea-motive-trailer-hoy",
-      "fecha": "2026-12-03",
-      "titulo": "Marvel's Iron Man reaparece: EA Motive confirma PS5, Xbox Series y PC y trailer hoy",
-      "juego": "Marvel's Iron Man",
-      "etiqueta": "#IronMan",
-      "imagen": "",
-      "contenido": "Después de casi cuatro años en silencio, el juego de Iron Man de Electronic Arts vuelve a dar señales de vida. La cuenta oficial del proyecto publicó un teaser corto en el que Tony Stark se pone la armadura roja y dorada, acompañado del mensaje \"For real this time\" (\"esta vez va en serio\"), y confirmó el nombre oficial: Marvel's Iron Man.\n\nEl juego lo desarrolla EA Motive, el estudio detrás del remake de Dead Space y de Star Wars: Squadrons. Será una aventura de acción en tercera persona para un solo jugador y llegará a PlayStation 5, Xbox Series X|S y PC. El tráiler completo de presentación se estrena hoy, 3 de diciembre, a las 8:00 a. m. hora del Pacífico (12:00 del mediodía en La Paz y Santo Domingo).\n\nPor ahora no hay fecha de lanzamiento ni precio. EA anunció el proyecto en 2022 como el primero de un acuerdo con Marvel Entertainment para varios juegos, y desde entonces apenas se había mostrado algo.\n\nEl tráiler de hoy debería aclarar qué tan avanzado está y cómo se juega. ¿Qué esperan ver de un Iron Man hecho por los responsables de Dead Space?",
-      "fuentes": [
-        {
-          "nombre": "GGRecon",
-          "url": "https://www.ggrecon.com/articles/marvels-iron-man-reveal-trailer-time/"
-        },
-        {
-          "nombre": "GosuGamers",
-          "url": "https://www.gosugamers.net/entertainment/news/79559-marvel-s-iron-man-teased-ahead-of-trailer-reveal-launching-on-ps5-xbox-series-x-s-and-pc"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-state-of-decay-3-early-access-2-marzo-secret-mode",
-      "fecha": "2026-12-03",
-      "titulo": "State of Decay 3 llega en acceso anticipado a PC el 2 de marzo de 2027 con Secret Mode",
-      "juego": "State of Decay 3",
-      "etiqueta": "#StateOfDecay3",
-      "imagen": "",
-      "contenido": "State of Decay 3 ya tiene fecha para que el público lo juegue: el 2 de marzo de 2027 entra en acceso anticipado en PC, a través de Steam y de Xbox PC Game Preview. Lo anunciaron Undead Labs y Secret Mode, que será la editora del juego.\n\nEs el primer gran paso del estudio desde que se independizó de Xbox en septiembre, conservando sus propiedades intelectuales. Con este acuerdo, Secret Mode también se queda con los derechos de publicación de State of Decay y State of Decay 2. La versión final sigue prevista para PC, Xbox Series X|S y, por primera vez en la saga, PlayStation 5.\n\nTodavía no se conocen el precio del acceso anticipado ni la fecha del lanzamiento completo. El juego venía en alfa cerrada desde mayo de 2026 con un grupo de jugadores que ha dado opiniones al equipo, y el jefe del estudio, Philip Holt, explicó que el acceso anticipado busca seguir construyendo el juego junto a la comunidad.\n\nPara una saga que nació como exclusiva de Xbox, el salto a PlayStation y a otras tiendas de PC es un cambio importante. ¿Lo jugarían en acceso anticipado o prefieren esperar la versión final?",
-      "fuentes": [
-        {
-          "nombre": "TheSixthAxis",
-          "url": "https://www.thesixthaxis.com/2026/12/02/state-of-decay-3-will-launch-into-early-access-in-march-2027-secret-mode-to-publish/"
-        },
-        {
-          "nombre": "Noisy Pixel",
-          "url": "https://noisypixel.net/state-of-decay-3-early-access-release-date-ps5/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-dan-houser-absurdaverse-juego-comedia-smilegate",
-      "fecha": "2026-12-03",
-      "titulo": "Dan Houser prepara un mundo abierto de comedia satírica con Smilegate; se mostrará en 2027",
-      "juego": "Grand Theft Auto V",
-      "etiqueta": "#DanHouser",
-      "imagen": "",
-      "contenido": "Dan Houser, cofundador de Rockstar y guionista clave de GTA V y Red Dead Redemption 2, tiene un segundo juego en marcha en su estudio Absurd Ventures. Es una aventura de acción de mundo abierto, de corte satírico y con mucha comedia, ambientada en el Absurdaverse, el universo humorístico que la compañía también está llevando a la animación.\n\nLa coreana Smilegate, conocida por Crossfire, será la editora. Es el segundo acuerdo entre ambas: ya publicaba el otro proyecto del estudio, un mundo abierto de ciencia ficción ambientado en A Better Paradise. Houser es director creativo y guionista principal, junto a sus colaboradores de siempre Michael Unsworth y Lazlow. El desarrollo corre a cargo de Absurd Marin, en California, liderado por Bret Robbins, director creativo del Dead Space original, con veteranos de Naughty Dog, Rocksteady, Telltale y Sledgehammer.\n\nNo hay plataformas ni fecha. Houser dijo en un video que la primera presentación del juego llegará en 2027.\n\nCon GTA VI recién lanzado sin él, ver qué hace Houser por su cuenta con la sátira que marcó a Rockstar es de lo más interesante que queda por descubrir.",
-      "fuentes": [
-        {
-          "nombre": "Absurd Ventures (oficial)",
-          "url": "https://www.absurdventures.com/feed/posts/001000024"
-        },
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/smilegate-to-publish-absurd-ventures-untitled-aaa-open-world-satirical-action-adventure-game"
-        },
-        {
-          "nombre": "Kotaku",
-          "url": "https://kotaku.com/gta-5-and-red-dead-redemption-2-writer-dan-houser-says-his-new-comedy-open-world-game-is-headed-for-a-2027-reveal-2001002650"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-panzer-dragoon-ii-zwei-remake-21-enero-2027",
-      "fecha": "2026-12-03",
-      "titulo": "Panzer Dragoon II Zwei: Remake sale el 21 de enero de 2027 por 24,99 dólares",
-      "juego": "Panzer Dragoon II Zwei",
-      "etiqueta": "#PanzerDragoon",
-      "imagen": "",
-      "contenido": "El clásico de Sega Saturn vuelve con fecha confirmada. Panzer Dragoon II Zwei: Remake llega el 21 de enero de 2027 a PlayStation 5, Xbox Series X|S, Nintendo Switch 2 y PC (Steam, Epic Games Store y GOG), con un precio de 24,99 dólares. Lo publica Forever Entertainment y lo desarrollan MegaPixel Studio y Storm Trident, los mismos responsables del remake del primer Panzer Dragoon.\n\nHay un cambio importante de plataformas: las versiones de PS4, Xbox One y la primera Switch, anunciadas en su momento, ya no aparecen en los planes, y Switch 2 ocupa su lugar.\n\nEl remake mantiene la base de shooter sobre raíles del original, con el dragón Lagi evolucionando según cómo juegues, rutas alternativas en los niveles y jefes. Suma controles clásicos y modernos, la opción de escuchar la banda sonora original o los nuevos arreglos de Saori Kobayashi, y la Pandora's Box, con opciones y variantes de misión que se desbloquean al terminar la campaña.\n\nPara muchos, Zwei es el mejor de la saga. ¿Le darán una oportunidad a este regreso?",
-      "fuentes": [
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc"
-        },
-        {
-          "nombre": "Instant Gaming News",
-          "url": "https://news.instant-gaming.com/en/articles/23305-panzer-dragoon-zwei-remake-is-coming-to-consoles-and-pc-on-january-21-2027"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-twitch-dan-clancy-deja-cargo-ceo",
-      "fecha": "2026-12-03",
-      "titulo": "Dan Clancy dejará de ser CEO de Twitch tras casi cuatro años; aún no hay sucesor",
-      "juego": "Twitch",
-      "etiqueta": "#Twitch",
-      "imagen": "",
-      "contenido": "Twitch cambiará de jefe. Dan Clancy anunció el 2 de diciembre, en una entrada del blog oficial de la plataforma titulada \"Thank you, Twitch\", que deja el cargo de director ejecutivo después de casi cuatro años.\n\nClancy llegó a Twitch en 2019 como presidente y asumió como CEO en marzo de 2023, cuando el cofundador Emmett Shear se marchó. No se ha nombrado a nadie para reemplazarlo ni hay fecha para el relevo: seguirá en el puesto hasta que llegue su sucesor y ayudará en la transición.\n\nSegún explicó, dirigir la plataforma le consumía casi todo su tiempo y energía, y su objetivo principal fue poner a Twitch sobre una base más sostenible, algo en lo que cree que se avanzó. Ahora quiere dedicarse a explorar cómo la tecnología influye en la forma en que la gente se conecta, y también pasar más tiempo transmitiendo en su propio canal, que tiene desde 2022.\n\nSu etapa estuvo marcada por cambios en las reglas para creadores y en la economía de la plataforma. Quien llegue tendrá que lidiar con la competencia de YouTube y Kick por el streaming de videojuegos.",
-      "fuentes": [
-        {
-          "nombre": "Dexerto",
-          "url": "https://www.dexerto.com/twitch/twitch-ceo-dan-clancy-says-hes-stepping-down-and-plans-to-stream-more-3433458/"
-        },
-        {
-          "nombre": "IBTimes UK",
-          "url": "https://www.ibtimes.co.uk/dan-clancy-step-down-twitch-ceo-streaming-1836409"
         }
       ]
     }
