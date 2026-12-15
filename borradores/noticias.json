@@ -1,6 +1,63 @@
 {
-  "actualizado": "2026-12-14T10:51:47Z",
+  "actualizado": "2026-12-15T10:55:55Z",
   "borradores": [
+    {
+      "id": "2026-12-15-xbox-suspensiones-logro-gta-vi-error",
+      "fecha": "2026-12-15",
+      "titulo": "Xbox admite que suspendió por error a jugadores de GTA VI por un logro con groserías",
+      "juego": "Grand Theft Auto VI",
+      "etiqueta": "#Xbox",
+      "imagen": "",
+      "contenido": "Microsoft reconoció que su sistema de moderación castigó a jugadores de Grand Theft Auto VI en Xbox sin que hubieran hecho nada malo. El problema venía de un logro de la historia que se desbloquea solo al terminar el capítulo 2 y cuyo nombre lleva una palabrota parcialmente censurada. Cuando la consola compartía ese logro de forma automática en el feed de actividad, otros usuarios lo reportaban y el sistema aplicaba la sanción.\n\nLas suspensiones eran de unas 48 horas y, según los afectados, bloqueaban el feed de actividad y en algunos casos también los mensajes y el chat de voz. Xbox explicó en su cuenta de soporte que ya aplicó una corrección y que está retirando las suspensiones dadas por este motivo. El logro es prácticamente inevitable: TrueAchievements estima que lo tiene alrededor del 75% de quienes juegan GTA VI en Xbox.\n\nEl caso se suma a otras quejas recientes por sanciones automáticas en Xbox ligadas a la subida automática de clips y capturas. Si te tocó una de estas suspensiones, debería desaparecer sola; si no es así, toca revisar el apartado de cumplimiento de tu cuenta. ¿Les llegó a pasar a ustedes?",
+      "fuentes": [
+        {
+          "nombre": "This Week in Videogames",
+          "url": "https://thisweekinvideogames.com/news/xbox-confirms-users-were-incorrectly-suspended-for-unlocking-gta-vi-achievement/"
+        },
+        {
+          "nombre": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/GTA-6-Xbox-a-are-being-banned-for-story-achievement-with-vulgar-name.1476309.0.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-eve-online-filtracion-datos-jugadores",
+      "fecha": "2026-12-15",
+      "titulo": "EVE Online sufre una filtración de datos que expone correos y nombres de personajes",
+      "juego": "EVE Online",
+      "etiqueta": "#EVEOnline",
+      "imagen": "",
+      "contenido": "Fenris Creations, el estudio detrás de EVE Online y EVE Vanguard, confirmó una brecha de seguridad. Un tercero consiguió una credencial interna de su servicio de inicio de sesión y la usó el 5 de diciembre para recopilar información de cuentas a gran escala. El estudio detectó el problema el 9 de diciembre, cambió la credencial ese mismo día y lo comunicó oficialmente el 11.\n\nEn la mayoría de las cuentas quedaron expuestos el correo, el nombre de usuario y los nombres de los personajes. En algunas, sobre todo las creadas antes de junio de 2019, también el nombre real y la fecha de nacimiento. Según el estudio, no se filtraron contraseñas ni datos de pago, y no hay pruebas de que se hayan robado cuentas. Ya avisó a las autoridades de protección de datos de Islandia y del Reino Unido.\n\nEn EVE esto pesa más que en otros juegos: buena parte de su gracia está en el espionaje entre alianzas, y la comunidad teme que se puedan vincular personajes secundarios con sus dueños. El estudio recomienda activar la verificación en dos pasos, cambiar la contraseña si la usas en otros sitios y desconfiar de enlaces o de quien use tu nombre para ganarse tu confianza.",
+      "fuentes": [
+        {
+          "nombre": "EVE Online (comunicado oficial)",
+          "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026"
+        },
+        {
+          "nombre": "PC Gamer",
+          "url": "https://pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-divinity-larian-gameplay-pax-east-2027",
+      "fecha": "2026-12-15",
+      "titulo": "Divinity, lo nuevo de Larian, mostrará su primer gameplay en vivo en PAX East 2027",
+      "juego": "Divinity",
+      "etiqueta": "#Divinity",
+      "imagen": "",
+      "contenido": "Larian Studios ya tiene fecha para enseñar por primera vez cómo se juega Divinity, su próximo RPG tras Baldur's Gate 3. Según su primera actualización para la comunidad, publicada en la web oficial del juego, la presentación será en PAX East, en Boston, el 22 de abril de 2027, el primer día del evento.\n\nNo será un tráiler montado: el estudio mostrará más de una hora de partida en directo y sin cortes, con Swen Vincke a los controles. Lo más curioso es que el público presente podrá influir en algunas de las decisiones que se tomen en el escenario, una forma de lucir el sistema de consecuencias que Larian lleva meses promocionando. Vincke ha llegado a decir que, al lado de Divinity, Baldur's Gate 3 parece un juego lineal.\n\nDivinity se anunció en The Game Awards 2025 y no apareció en la gala de este año, así que esta es la primera señal concreta de cuándo lo veremos en acción. Todavía no hay fecha de lanzamiento ni plataformas confirmadas. ¿Le tienen fe a que Larian supere lo que hizo con Baldur's Gate 3?",
+      "fuentes": [
+        {
+          "nombre": "Game Rant",
+          "url": "https://gamerant.com/divinity-gameplay-reveal-pax-east-2027-baldurs-gate-3/"
+        },
+        {
+          "nombre": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/177807-divinity-will-get-a-full-hour-of-live-gameplay-at-pax-east-2027.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-path-of-exile-2-record-steam-1-0",
       "fecha": "2026-12-14",
@@ -835,94 +892,6 @@
         {
           "nombre": "Khel Now",
           "url": "https://khelnow.com/gaming/the-witcher-4-game-awards-2026-trailer-202612"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-halo-methodical-games-activision-raleigh",
-      "fecha": "2026-12-04",
-      "titulo": "Activision confía el próximo Halo a Methodical Games, un estudio nuevo en Raleigh",
-      "juego": "Halo: Campaign Evolved",
-      "etiqueta": "#Halo",
-      "imagen": "",
-      "contenido": "Ya sabemos quién hará el siguiente Halo. Activision anunció que Methodical Games, un estudio ubicado en Raleigh, Carolina del Norte, será el equipo dedicado a desarrollar la próxima entrega de la saga. Al frente estará Frank Gigliotti, un veterano con casi tres décadas en la industria que pasó por Call of Duty en Infinity Ward, Titanfall en Respawn y Fortnite en Epic Games.\n\nSegún Activision, el equipo está formado por gente que ha trabajado en Halo, Gears of War, Titanfall, Destiny, Call of Duty y Apex Legends. Rob Kostich, presidente de la compañía, aseguró que la meta es crear \"el mejor juego de Halo de la historia\". Eso sí: no hay plataformas, nombre ni ventana de lanzamiento, y el proyecto está en una etapa muy temprana.\n\nEl anuncio llega meses después de la reestructuración de Xbox de septiembre, que dejó muy golpeado a Halo Studios (antes 343 Industries) y pasó la franquicia a Activision. Halo: Campaign Evolved queda así como el último trabajo de Halo Studios con el Jefe Maestro.\n\n¿Les da confianza un equipo de veteranos de shooters o preferirían que Halo se hubiese quedado en casa?",
-      "fuentes": [
-        {
-          "nombre": "Game Informer",
-          "url": "https://gameinformer.com/2026/12/03/activision-announces-the-studio-making-the-next-halo-game"
-        },
-        {
-          "nombre": "Wccftech",
-          "url": "https://wccftech.com/next-halo-developer-methodical-games-activision/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-talos-principle-3-11-marzo-devolver-direct",
-      "fecha": "2026-12-04",
-      "titulo": "The Talos Principle 3 sale el 11 de marzo de 2027 y confirma versión para Xbox",
-      "juego": "The Talos Principle 3",
-      "etiqueta": "#TalosPrinciple",
-      "imagen": "",
-      "contenido": "El Devolver Direct de ayer trajo la fecha que esperaban los fans de los puzles filosóficos: The Talos Principle 3, de Croteam, llegará el 11 de marzo de 2027 a PC, PlayStation 5 y Xbox Series X|S. La versión de Xbox es nueva, porque hasta ahora solo se había confirmado para PC y PS5. Ya tiene tráiler y página en Steam, aunque todavía no hay precio.\n\nEsta tercera entrega se presenta como el cierre de la trilogía. La historia transcurre en un futuro lejano donde la humanidad ya no existe y las máquinas pensantes ocupan su lugar. El escenario principal es la Anomalía, una especie de puente hacia recuerdos fragmentados de otros mundos. Croteam promete más de 12 mundos con sus propias historias y personajes, mecánicas nuevas en cada tramo y puzles opcionales más difíciles para los veteranos.\n\nEl Direct también presentó seis indies para PC, entre ellos Apomo District, un soulslike acogedor con inspiración en Ghibli, y North Shore, una aventura de patinaje sobre hielo en el Canadá del siglo XIX. Basalt: The Cursed Vein e Inari: The Seven Daughters ya tienen pruebas abiertas en Steam.",
-      "fuentes": [
-        {
-          "nombre": "Press Start",
-          "url": "https://press-start.com.au/news/playstation/2026/12/04/everything-announced-at-devolver-direct-2026/"
-        },
-        {
-          "nombre": "Output Lag",
-          "url": "https://outputlag.com/news/the-talos-principle-3-lands-on-pc-xbox-series-xs-and-playstation-5-on-march-11-2027/"
-        },
-        {
-          "nombre": "TheSixthAxis",
-          "url": "https://www.thesixthaxis.com/2026/12/03/the-devolver-direct-2026-had-six-new-indie-game-reveals/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-broken-sword-smoking-mirror-reforged-21-enero",
-      "fecha": "2026-12-04",
-      "titulo": "Broken Sword: The Smoking Mirror – Reforged llega el 21 de enero de 2027",
-      "juego": "Broken Sword - The Smoking Mirror: Reforged",
-      "etiqueta": "#BrokenSword",
-      "imagen": "",
-      "contenido": "Revolution Software ya le puso fecha a su nueva versión de Broken Sword II: The Smoking Mirror – Reforged saldrá el 21 de enero de 2027 en PC, PlayStation 5, Xbox Series X|S, Xbox One, Nintendo Switch y, como novedad confirmada, Switch 2. En PC estará en Steam, GOG y Epic Games Store, con versión nativa para Linux. El precio todavía no es oficial.\n\nEs una reinterpretación de la aventura gráfica de 1997 en la que George Stobbart y Nico Collard recorren París, Londres, el Caribe y Centroamérica. Los fondos se volvieron a pintar a mano en 4K a partir de los bocetos originales a lápiz, y las animaciones combinan cuadros del juego clásico con trabajo nuevo dibujado a mano. La banda sonora de Barrington Pheloung vuelve remasterizada, y con solo pulsar un botón se puede cambiar al aspecto original en 480p.\n\nEs el mismo camino que siguió el primer juego con Shadow of the Templars – Reforged. Para los que crecieron con los point-and-click de los noventa, es una buena excusa para volver, y para los nuevos, una puerta de entrada a un clásico del género.",
-      "fuentes": [
-        {
-          "nombre": "Time Extension",
-          "url": "https://www.timeextension.com/news/2026/12/broken-sword-ii-remake-the-smoking-mirror-reforged-launches-on-pc-and-consoles-january-2027"
-        },
-        {
-          "nombre": "GamingOnLinux",
-          "url": "https://www.gamingonlinux.com/2026/12/broken-sword-the-smoking-mirror-reforged-set-to-arrive-january-21-2027/"
-        },
-        {
-          "nombre": "Nintendo Everything",
-          "url": "https://nintendoeverything.com/broken-sword-the-smoking-mirror-reforged-gets-release-date-also-confirmed-for-nintendo-switch-2/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-petit-planet-hoyoverse-lanzamiento-4-diciembre",
-      "fecha": "2026-12-04",
-      "titulo": "Petit Planet, el simulador de vida espacial de HoYoverse, ya está disponible en PC y móviles",
-      "juego": "Petit Planet",
-      "etiqueta": "#PetitPlanet",
-      "imagen": "",
-      "contenido": "HoYoverse, el estudio detrás de Genshin Impact y Honkai: Star Rail, lanza hoy 4 de diciembre Petit Planet, su primer simulador de vida. El juego es gratuito y llega a PC, iOS y Android con progreso compartido entre plataformas. La versión para Nintendo Switch 2 está prevista para 2027.\n\nLa propuesta es tranquila: eres un cuidador de planetas que llega al Mar Estelar y debe hacer crecer una semilla hasta convertirla en un gran árbol que va cambiando el paisaje, las estaciones y el ecosistema de tu pequeño mundo. Hay más de mil prendas y muebles para personalizarlo, vecinos con los que convivir, barcos para explorar islotes cercanos y minijuegos y subastas en un mercado galáctico.\n\nCon el lanzamiento arranca también su primer evento de creaciones de temporada, que premia con objetos dentro del juego a quienes compartan sus diseños. Es una apuesta distinta para una compañía conocida por sus RPG de acción, y entra a competir en el terreno de los juegos acogedores. ¿Le darán una oportunidad o prefieren que HoYoverse siga con la acción?",
-      "fuentes": [
-        {
-          "nombre": "Inven Global",
-          "url": "https://www.invenglobal.com/articles/28004/hoyoverses-petit-planet-to-launch-globally-on-december-4"
-        },
-        {
-          "nombre": "Pocket Gamer.biz",
-          "url": "https://www.pocketgamer.biz/hoyoverses-petit-planet-sets-december-4th-release-date/"
-        },
-        {
-          "nombre": "Simulation Daily",
-          "url": "https://simulationdaily.com/news/today-in-gaming-news-december-3-2026"
         }
       ]
     }
