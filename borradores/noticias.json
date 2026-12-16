@@ -1,6 +1,63 @@
 {
-  "actualizado": "2026-12-15T10:55:55Z",
+  "actualizado": "2026-12-16T10:57:35Z",
   "borradores": [
+    {
+      "id": "2026-12-16-halo-campaign-evolved-firefight-gratis",
+      "fecha": "2026-12-16",
+      "titulo": "Halo: Campaign Evolved recupera Firefight con una actualización gratuita",
+      "juego": "Halo: Campaign Evolved",
+      "etiqueta": "#Halo",
+      "imagen": "",
+      "contenido": "Halo Studios lanzó el 15 de diciembre la actualización gratuita de invierno de Halo: Campaign Evolved, y con ella vuelve uno de los modos más queridos de la saga: Firefight. Está disponible en Xbox Series X|S, PS5 y PC, con juego cruzado entre plataformas.\n\nEl paquete trae nueve variantes del modo. Firefight Classic propone tres rondas de cinco oleadas, Firefight Unlimited lanza enemigos sin fin con calaveras cada vez más duras y Fiestafight cambia tu arsenal en cada reaparición. A eso se suman seis versiones arcade como Sniperfight, Gruntpocalypse o Floodfight. Hay diez arenas nuevas, servidores dedicados, emparejamiento y pantalla dividida para dos en consola.\n\nNo es lo único. Llega el modo Theater para grabar y repasar partidas de Firefight y de la campaña, puntuaciones y tiempos de referencia en todas las misiones, marcadores para el cooperativo, tres variantes de enemigos nuevas (entre ellas un Zealot infectado por el Flood) y 33 recompensas cosméticas desbloqueables mediante desafíos.\n\nPara un remake que muchos veían como una experiencia de campaña y poco más, Firefight le da una razón clara para seguir instalado. ¿Lo van a probar con su escuadra estas navidades?",
+      "fuentes": [
+        {
+          "nombre": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/halo-campaign-evolved-gets-free-firefight-winter-update-this-week-full-patch-notes-revealed"
+        },
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/halo-campaign-evolved-firefight-update-launches-december-15"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-palworld-1-1-side-by-side-jefes-companeros",
+      "fecha": "2026-12-16",
+      "titulo": "Palworld 1.1 ya está disponible: los jefes de las torres ahora pueden ser tus compañeros",
+      "juego": "Palworld",
+      "etiqueta": "#Palworld",
+      "imagen": "",
+      "contenido": "Pocketpair publicó el 15 de diciembre Side by Side, la versión 1.1 de Palworld y su primera gran actualización desde la salida de la versión 1.0. Es gratis para quienes ya tienen el juego.\n\nLa novedad estrella es que ahora puedes reclutar como compañeros a los jefes de las torres. Para lograrlo hay que completar una cadena de misiones secundarias que se abre después de la misión principal de cada jefe, y al llegar al Árbol del Mundo se desbloquean versiones más fuertes. También hay una misión nueva tras vencer al jefe del Árbol del Mundo que termina con un Pal único, desafíos en dificultad Extrema y un destino de expedición nuevo para el final del juego.\n\nLa gestión de bases recibe mejoras que la comunidad venía pidiendo: cola de producción, filtros por objeto en los cofres y la opción de cambiar a varios Pals de base a la vez. Además llegan 22 aspectos nuevos para Pals, muebles y soportes para armas, y ajustes de exploración como un planeador que solo gasta energía al acelerar y nadar sin consumir resistencia. Eso sí, el nivel máximo se queda igual.\n\nCon esto, Palworld sigue sumando razones para volver a las islas de Palpagos.",
+      "fuentes": [
+        {
+          "nombre": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/palworld-side-by-side-free-expansion-is-out-now/"
+        },
+        {
+          "nombre": "Destructoid",
+          "url": "https://www.destructoid.com/palworld-side-by-side-update-patch-notes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-wow-parche-12-2-eclipse-retraso-febrero",
+      "fecha": "2026-12-16",
+      "titulo": "World of Warcraft retrasa el parche 12.2 a febrero tras varias actualizaciones con errores",
+      "juego": "World of Warcraft",
+      "etiqueta": "#WorldOfWarcraft",
+      "imagen": "",
+      "contenido": "Blizzard confirmó que el parche 12.2 de World of Warcraft: Midnight, llamado Eclipse, no llegará a finales de enero como estaba previsto. El productor ejecutivo Ion Hazzikostas explicó en el sitio oficial del juego que la actualización se moverá a mediados de febrero, con el 16 como fecha probable aunque todavía sujeta a cambios.\n\nLa decisión llega después de varios parches seguidos con problemas serios. El más reciente, el 12.1.7, provocó pérdidas de reputación con facciones y reinició las interfaces personalizadas de muchos jugadores. Según Hazzikostas, las semanas extra se usarán para pulir el contenido, no para añadirle más cosas, y resumió el cambio de enfoque así: la cantidad y la frecuencia de las actualizaciones \"no significan mucho si la calidad sufre\".\n\nTambién importa lo que viene después. Desde 2023, WoW ha sacado un parche grande aproximadamente cada ocho semanas, y Blizzard ahora va a replantear ese ritmo sin volver a las largas sequías de contenido de otras épocas. Tras Eclipse, el estudio planea presentar la expansión The Last Titan.\n\n¿Prefieren esperar un poco más a cambio de parches más estables?",
+      "fuentes": [
+        {
+          "nombre": "Kotaku",
+          "url": "https://kotaku.com/world-of-warcrafts-next-major-patch-delayed-after-multiple-messy-releases-2001008609"
+        },
+        {
+          "nombre": "Icy Veins",
+          "url": "https://www.icy-veins.com/wow/news/wow-just-pushed-patch-12-2-to-february-and-is-rethinking-its-8-week-patch-cadence/"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-xbox-suspensiones-logro-gta-vi-error",
       "fecha": "2026-12-15",
@@ -785,113 +842,6 @@
         {
           "nombre": "Web oficial de Burn Nor Blaze",
           "url": "https://burnnorblaze.kurogames.com/en/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-fortnite-out-of-time-fin-capitulo-7",
-      "fecha": "2026-12-05",
-      "titulo": "Fortnite cierra hoy el Capítulo 7 con el evento Out of Time y abre una nueva etapa",
-      "juego": "Fortnite",
-      "etiqueta": "#Fortnite",
-      "imagen": "",
-      "contenido": "Fortnite despide hoy, sábado 5 de diciembre, el Capítulo 7 con el evento en vivo Out of Time. Según el anuncio oficial de Epic, arranca a las 2:00 p. m. hora del Este (3:00 p. m. en La Paz y Santo Domingo), y la playlist abre 40 minutos antes. Cuando empiece el pre-show, el resto de modos de Epic quedarán bloqueados, así que conviene terminar las partidas a tiempo.\n\nQuien asista se llevará un traje dorado aleatorio de la temporada que todavía no tenga, entre opciones como Miku, A$AP Rocky, Lil Uzi Vert o el propio Captain X, cuya identidad se revelará durante el show musical. Además, iniciar sesión hoy entre las 9:00 a. m. y las 3:00 p. m. ET da un paraguas, un envoltorio y una mochila dorados, y ver Fortnite en Twitch hasta el lunes desbloquea a Solid Gold Jonesy.\n\nLo más llamativo es lo que viene después: Epic presentó este cierre como el final de los capítulos numerados y sus avances apuntan a una nueva fase llamada Fortnite Infinite, con un mapa nuevo. Lo que Epic no ha detallado es cuánto durará la caída de servidores ni todo lo que traerá esa etapa.\n\n¿Ustedes creen que dejar atrás los capítulos le hace bien a Fortnite?",
-      "fuentes": [
-        {
-          "nombre": "Fortnite (oficial)",
-          "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5"
-        },
-        {
-          "nombre": "IBTimes UK",
-          "url": "https://www.ibtimes.co.uk/fortnite-out-time-finale-captain-x-infinite-season-1-1835842"
-        },
-        {
-          "nombre": "GosuGamers",
-          "url": "https://www.gosugamers.net/entertainment/news/79550-everything-we-know-about-fortnite-s-out-of-time-event-and-fortnite-infinite"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-dispatch-temporada-2-confirmada",
-      "fecha": "2026-12-05",
-      "titulo": "Dispatch tendrá temporada 2: AdHoc Studio la confirma y tus decisiones se mantendrán",
-      "juego": "Dispatch",
-      "etiqueta": "#Dispatch",
-      "imagen": "",
-      "contenido": "AdHoc Studio confirmó que Dispatch tendrá una segunda temporada. El anuncio llegó primero con un video corto en sus redes, donde se veía un guion con el título del proyecto, y luego con una publicación en su web oficial. El estudio aclara que está en etapas tempranas de desarrollo, así que todavía no hay fecha, ventana de lanzamiento ni plataformas confirmadas.\n\nLo que sí está claro es que la historia continuará donde la dejó la primera temporada y que las decisiones que tomaste allí tendrán peso en lo que viene. AdHoc volverá a encargarse tanto del desarrollo como de la publicación.\n\nEl contexto ayuda a entender por qué: la primera temporada de esta aventura narrativa de superhéroes superó los cinco millones de copias vendidas en PS5, Xbox Series, Switch, Switch 2 y PC, y sus versiones para iOS y Android llegan el 9 de diciembre. Los directores creativos Nick Herman y Dennis Lenart dijeron que ahora saben que están construyendo una franquicia, no solo un juego.\n\nPara un estudio fundado por veteranos de Telltale, es una señal de que las aventuras episódicas todavía tienen público. ¿Qué decisión de la primera temporada quieren ver pesar más?",
-      "fuentes": [
-        {
-          "nombre": "AdHoc Studio (oficial)",
-          "url": "https://adhocstudio.com/news/dispatch-season-2-confirmed"
-        },
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced"
-        },
-        {
-          "nombre": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/dispatch-season-2-now-official-in-the-early-stages-of-development"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-wolverine-actualizacion-diciembre-permadeath",
-      "fecha": "2026-12-05",
-      "titulo": "Marvel's Wolverine recibe su actualización de diciembre con modo Permadeath y traje nuevo",
-      "juego": "Marvel's Wolverine",
-      "etiqueta": "#Wolverine",
-      "imagen": "",
-      "contenido": "Insomniac Games lanzó ayer, 4 de diciembre, la actualización de diciembre de Marvel's Wolverine en PS5. La novedad más fuerte es el modo Permadeath, llamado The Death of Wolverine: un nivel de desafío en el que morir reinicia todo el progreso de la historia. Para quien sintió que Logan era demasiado difícil de matar, aquí está la respuesta.\n\nTambién llegan cuatro Nightmare Trials nuevas. We Only Got Forever es una tanda infinita de oleadas, Rogue's Gallery encadena tres jefes, With Friends Like These te pone a pelear junto a aliados como Jean Grey, Mystique y Sabretooth, y Rage Room consiste en destrozar objetos contra reloj. Completarlas desbloquea el traje Bone Claw Animated, inspirado en la segunda temporada de X-Men '97.\n\nEl combate suma técnicas como Get Behind, Whirling Ender, Extended Combo y Helix Conversion, nuevas adaptaciones y varios ajustes de balance. En calidad de vida hay cámara cinemática de combate, opción para ocultar las marcas de escalada, trajes de historia en New Game+ y la posibilidad de desactivar el daño visual de los trajes.\n\n¿Alguien se atreve a pasarlo en Permadeath?",
-      "fuentes": [
-        {
-          "nombre": "PlayStation Blog (oficial)",
-          "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/"
-        },
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-marvels-iron-man-2027-direct-20-enero",
-      "fecha": "2026-12-05",
-      "titulo": "Marvel's Iron Man llega en 2027 y tendrá un Direct de jugabilidad el 20 de enero",
-      "juego": "Marvel's Iron Man",
-      "etiqueta": "#IronMan",
-      "imagen": "",
-      "contenido": "Tras años de silencio, el Iron Man de EA Motive por fin mostró su tráiler de revelación y ya tiene ventana: saldrá en 2027 para PS5, Xbox Series y PC. Aún no hay fecha exacta, precio ni ediciones, pero EA anunció un Marvel's Iron Man Direct para el 20 de enero de 2027, con una mirada más profunda a la jugabilidad, que se emitirá en YouTube y Disney+.\n\nSegún la descripción oficial, es una aventura de acción para un jugador en tercera persona con una historia original ambientada en Chicago, que sigue a Tony Stark en su camino de inventor brillante a superhéroe. Se podrán diseñar y mejorar armaduras en el laboratorio con ayuda de J.A.R.V.I.S., volar con repulsores entre los rascacielos y pelear con un sistema de combate de cuatro cuadrantes que mezcla ataques aéreos, golpes en vuelo, esquives y cuerpo a cuerpo.\n\nEs una novedad importante respecto a lo que se sabía hace dos días, cuando solo estaban confirmadas las plataformas. El proyecto se anunció en 2022 y esta es la primera vez que EA lo muestra oficialmente. ¿Les convenció el tráiler?",
-      "fuentes": [
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/marvels-iron-man-launches-in-2027-debut-trailer"
-        },
-        {
-          "nombre": "Gamereactor",
-          "url": "https://www.gamereactor.eu/marvels-iron-man-reveal-trailer-2027-iron-man-direct/"
-        },
-        {
-          "nombre": "Game Informer",
-          "url": "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-witcher-4-the-game-awards-10-diciembre",
-      "fecha": "2026-12-05",
-      "titulo": "The Witcher 4 estará en The Game Awards 2026 el 10 de diciembre",
-      "juego": "The Witcher 4",
-      "etiqueta": "#TheWitcher4",
-      "imagen": "",
-      "contenido": "Geoff Keighley confirmó que The Witcher 4 aparecerá en The Game Awards 2026, que se transmite el jueves 10 de diciembre desde Los Ángeles a las 7:30 p. m. hora del Este (8:30 p. m. en La Paz y Santo Domingo). El presentador publicó un adelanto en su cuenta de X, y CD Projekt Red le respondió en redes con un GIF de los ojos de Ciri cambiando tras tomar una poción de brujo.\n\nNi CD Projekt ni la organización de la gala han dicho qué se va a mostrar. Mucha gente espera jugabilidad, pero por ahora eso es solo deseo de la comunidad. Tampoco hay noticias oficiales sobre la fecha de lanzamiento.\n\nEl juego, protagonizado por Ciri, se reveló precisamente en The Game Awards 2024 con un tráiler cinemático, así que volver al mismo escenario tiene sentido. Además, hace unos días se supo que PlayStation acompañará la campaña de marketing de esta nueva entrega, lo que deja claro que CD Projekt está acelerando su promoción.\n\n¿Qué quieren ver de Ciri el próximo jueves?",
-      "fuentes": [
-        {
-          "nombre": "Instant Gaming News",
-          "url": "https://news.instant-gaming.com/en/articles/23327-the-witcher-4-will-be-at-the-game-awards-2026"
-        },
-        {
-          "nombre": "Khel Now",
-          "url": "https://khelnow.com/gaming/the-witcher-4-game-awards-2026-trailer-202612"
         }
       ]
     }
