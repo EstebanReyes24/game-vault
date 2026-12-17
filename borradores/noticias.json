@@ -1,6 +1,105 @@
 {
-  "actualizado": "2026-12-16T10:57:35Z",
+  "actualizado": "2026-12-17T10:47:13Z",
   "borradores": [
+    {
+      "id": "2026-12-17-mega-man-dual-override-23-abril-2027",
+      "fecha": "2026-12-17",
+      "titulo": "Mega Man: Dual Override ya tiene fecha: llega el 23 de abril de 2027",
+      "juego": "Mega Man: Dual Override",
+      "etiqueta": "#MegaMan",
+      "imagen": "",
+      "contenido": "Capcom aprovechó su transmisión especial por el aniversario de Mega Man para ponerle fecha a Dual Override: el juego sale el 23 de abril de 2027 en PS5, PS4, Xbox Series X|S, Xbox One, Switch 2, Switch y PC (Steam, Epic Games Store y Microsoft Store). Las reservas ya están abiertas y habrá una edición estándar y una Deluxe, que suma chips de acción, un set de trajes con Roll, el Dr. Light y el Dr. Wily, y ocho arreglos musicales extra.\n\nEl nuevo tráiler presentó a dos Robot Masters más: Sand Woman, que controla la arena, y los Build Men, una pareja de robots de construcción que se fusionan en uno solo. Con ellos ya se conocen los ocho jefes nuevos del juego, al que se suman ocho jefes clásicos en versión renovada, como Magnet Man R. Capcom también enseñó por primera vez a Melo, un personaje misterioso, y confirmó las voces de Mega Man (Ilan Galkoff), Proto Man (Jay Rincon) y el Dr. Wily (Mark Noble).\n\nLa espera no es poca cosa: es la primera entrega principal desde Mega Man 11, de 2018, y se podrá jugar tanto con Mega Man como con Proto Man, cada uno con su propio modo Override. El lanzamiento cae justo en la antesala de los 40 años de la saga. ¿Con cuál de los dos piensan arrancar?",
+      "fuentes": [
+        {
+          "nombre": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/16/mega-man-dual-override-gets-an-april-launch-date-two-more-robot-masters-revealed"
+        },
+        {
+          "nombre": "WorthPlaying",
+          "url": "https://worthplaying.com/article/2026/12/16/news/151674-mega-man-dual-override-reveals-voice-actors-comes-to-nintendo-switch2-playstation-xbox-and-pc-in-april-2027-pre-order-now-trailer/"
+        },
+        {
+          "nombre": "Capcom",
+          "url": "https://www.capcom-games.com/megaman/do/en-us/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-pragmata-3-millones-copias",
+      "fecha": "2026-12-17",
+      "titulo": "Pragmata supera los 3 millones de copias y se consolida como el gran estreno de Capcom",
+      "juego": "Pragmata",
+      "etiqueta": "#Pragmata",
+      "imagen": "",
+      "contenido": "Capcom confirmó que Pragmata ya pasó de los 3 millones de unidades vendidas en todo el mundo. La editora lo anunció el 16 de diciembre en su cuenta oficial y en su web, ocho meses después de que el juego saliera el 17 de abril en PS5, Xbox Series, Switch 2 y PC.\n\nEl ritmo ha sido constante: vendió un millón en sus primeros dos días y dos millones en apenas 16. Según Capcom, el empujón más reciente vino de sus campañas promocionales y de un DLC gratuito en colaboración con Mega Man. En el camino, la aventura de ciencia ficción también se llevó premios en los Japan Game Awards, los PlayStation Partner Awards de Japón y Asia y los Thailand Game Awards, aunque salió con las manos vacías de The Game Awards pese a sus dos nominaciones.\n\nLa cifra pesa por una razón sencilla: Pragmata es una propiedad intelectual nueva que sufrió varios retrasos y pasó años en desarrollo, en una industria donde casi todo lo que vende fuerte es secuela o remake. Que una idea original, mezcla de acción y hackeo, llegue a estos números es una buena señal para que Capcom se siga arriesgando. ¿Le dieron una oportunidad este año?",
+      "fuentes": [
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million"
+        },
+        {
+          "nombre": "Beebom",
+          "url": "https://beebom.com/pragmata-3-million-copies-sold-worldwide-capcom-confirms/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-dokev-nuevo-gameplay-2028",
+      "fecha": "2026-12-17",
+      "titulo": "DokeV reaparece con su primer gameplay en años y apunta a 2028",
+      "juego": "DokeV",
+      "etiqueta": "#DokeV",
+      "imagen": "",
+      "contenido": "Pearl Abyss, el estudio de Crimson Desert, rompió por fin el silencio sobre DokeV. El 16 de diciembre publicó un nuevo video de desarrollo con gameplay en el motor del juego, el primero en mucho tiempo, y confirmó que su objetivo es lanzarlo en 2028 para PC y consolas.\n\nEl avance muestra a Summer, una niña que se muda con sus padres a una ciudad inspirada en Corea y descubre a los Dokebi, criaturas basadas en el folclore coreano que los adultos no pueden ver. Se les puede enfrentar, capturar y usar en combate, con un estilo que recuerda a Pokémon, pero mezclado con plataformas acrobáticas, magia y armas bastante locas, como pistolas de agua y martillos gigantes. También se ven minijuegos de fútbol, béisbol, dardos o yutnori, y formas de moverse por la ciudad en patineta, scooter o planeando con un paraguas.\n\nDokeV se anunció en 2019 y deslumbró con su tráiler de 2021, pero luego desapareció mientras el estudio se volcaba en Crimson Desert. Con ese juego ya en la calle y vendiendo bien, todo indica que Pearl Abyss tiene ahora las manos libres para su proyecto más colorido. Todavía falta, eso sí: el estudio promete más novedades antes del lanzamiento.",
+      "fuentes": [
+        {
+          "nombre": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/16/dokev-ps5-action-adventure-gameplay-trailer-2028-release"
+        },
+        {
+          "nombre": "Game Rant",
+          "url": "https://gamerant.com/pearl-abyss-dokev-pokemon-inspired-release-2028/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-nioh-3-bloody-insurrection-dlc-hoy",
+      "fecha": "2026-12-17",
+      "titulo": "Nioh 3 estrena hoy Bloody Insurrection, su segunda expansión, con un nuevo modo endgame",
+      "juego": "Nioh 3",
+      "etiqueta": "#Nioh3",
+      "imagen": "",
+      "contenido": "Bloody Insurrection, la segunda expansión de Nioh 3, llega hoy 17 de diciembre. Team Ninja lleva esta vez la historia a Shimabara en 1638, en plena rebelión, con Amakusa Shiro al frente de los insurgentes y Tachibana Muneshige como figura clave. Hay zonas nuevas como el pueblo del castillo, las cavernas bajo el monte Unzen y el castillo de Hara.\n\nEn lo jugable, suma artes marciales, ninjutsu, magia onmyo, espíritus guardianes y yokai inéditos. Lo más llamativo para quienes ya exprimieron el juego es Battlefield of Carnage, un modo endgame de frentes de batalla encadenados con jefes por piso, efectos especiales en cada campo y equipo del reino yokai. Además, quienes tengan las dos expansiones y hayan terminado la tercera vuelta desbloquean una cuarta, más difícil, llamada Nioh's Journey.\n\nEl DLC sale en PS5 y PC, las dos plataformas donde está el juego desde febrero. Para quienes juegan en Xbox, la cita es el 28 de enero de 2027: ese día Nioh 3 debuta en Xbox Series con una Complete Edition que incluye el juego base, Hell Rising, Bloody Insurrection y varios conjuntos de armadura. ¿Ya terminaron la primera expansión?",
+      "fuentes": [
+        {
+          "nombre": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30140/nioh-3-releases-dlc-vol-2-bloody-insurrection-on-dec-17"
+        },
+        {
+          "nombre": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/nioh-3-dlc-bloody-insurrection-launches-december-17-complete-edition-launches-january-28-2027"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-steam-rebajas-invierno-replay-2026",
+      "fecha": "2026-12-17",
+      "titulo": "Las rebajas de invierno de Steam empiezan hoy y Steam Replay 2026 ya está disponible",
+      "juego": "Baldur's Gate 3",
+      "etiqueta": "#Steam",
+      "imagen": "",
+      "contenido": "Valve abre hoy, 17 de diciembre, las rebajas de invierno de Steam. Arrancan a las 10:00 de la mañana hora del Pacífico (2:00 p. m. en La Paz y Santo Domingo) y duran 18 días, hasta el 4 de enero de 2027 a la misma hora.\n\nCon la oferta se abre también la votación de los Steam Awards, que cumplen su décima edición. Los jugadores podrán votar entre cinco finalistas por categoría hasta el 2 de enero, y este año hay un premio nuevo, el Hall of Fame, para elegir el mejor juego de la última década entre los anteriores ganadores del Juego del Año de Steam, una lista en la que figuran PUBG, Sekiro, Red Dead Redemption 2, Elden Ring y Baldur's Gate 3.\n\nMientras tanto, Steam Replay 2026 ya está activo en la tienda. El resumen anual muestra los juegos que más jugaste, cómo se reparte tu tiempo frente a años anteriores y los logros que desbloqueaste, y ahora también destaca los juegos en los que completaste todos los logros. Es buen momento para revisar la lista de deseados antes de que empiecen los descuentos. ¿Cuál votarían para el Hall of Fame?",
+      "fuentes": [
+        {
+          "nombre": "The Loadout",
+          "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame"
+        },
+        {
+          "nombre": "ShiftDelete.Net",
+          "url": "https://shiftdelete.net/en/steam-replay-2026-live-winter-sale-december-17"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-halo-campaign-evolved-firefight-gratis",
       "fecha": "2026-12-16",
@@ -773,75 +872,6 @@
         {
           "nombre": "Destructoid",
           "url": "https://www.destructoid.com/crusader-kings-3-events-were-written-using-ai/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-marathon-symbiosis-8-diciembre-pve",
-      "fecha": "2026-12-06",
-      "titulo": "Marathon estrena Symbiosis el 8 de diciembre con su primer modo PvE y una semana abierta",
-      "juego": "Marathon",
-      "etiqueta": "#Marathon",
-      "imagen": "",
-      "contenido": "Bungie ya tiene todo listo para Symbiosis, la actualización más grande que ha recibido Marathon desde su lanzamiento. Llega este lunes 8 de diciembre a PS5, Xbox Series X|S y PC (Steam), con juego y progreso cruzados, y será para todos los jugadores.\n\nLa novedad principal es Expedition, un modo solo PvE en el que se encadenan tres partidas seguidas, ya sea en solitario o con tu equipo, mejorando la build con potenciadores temporales. Para quienes prefieren pelear contra otros, llega en beta un Deathmatch 3 contra 3 en el que no se arriesga el equipo permanente. También se suma Limbo, una zona social con campos de tiro y un foso para duelos, además de un nuevo Runner, Bishop, un robot rápido que pelea con cuchillas, y dos armas: el lanzallamas V17 y el revólver Maverick. La zona Perimeter cambia con hongos y vida alienígena, y abre áreas nuevas como Burrows y Reservoir.\n\nPara atraer a gente nueva, del 8 al 15 de diciembre habrá una Open Play Week en la que cualquiera podrá jugar en Tau Ceti, y hasta el 22 de diciembre habrá recompensas por jugar con amigos. Ojo: en consolas sigue haciendo falta la suscripción de pago para el online.\n\nRecordemos que Bungie retrasó este contenido desde septiembre y dejó atrás el modelo de temporadas. ¿Le darás otra oportunidad a Marathon con el modo PvE?",
-      "fuentes": [
-        {
-          "nombre": "Bungie (comunicado vía Games Press)",
-          "url": "https://www.gamespress.com/First-look-Marathon-Symbiosis-gameplay-trailer-reveals-whats-coming-De"
-        },
-        {
-          "nombre": "Game Informer",
-          "url": "https://gameinformer.com/2026/11/10/marathons-symbiosis-update-adds-host-of-new-modes-including-permanent-pve-next-month"
-        },
-        {
-          "nombre": "CGMagazine",
-          "url": "https://www.cgmagonline.com/news/marathon-delays-upcoming-pve-update/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-alien-trilogy-definitive-edition-nightdive-2027",
-      "fecha": "2026-12-06",
-      "titulo": "Nightdive y Atari anuncian Alien Trilogy: Definitive Edition para 2027",
-      "juego": "Alien Trilogy",
-      "etiqueta": "#AlienTrilogy",
-      "imagen": "",
-      "contenido": "Nightdive Studios vuelve a hacer de las suyas con los clásicos de los noventa. Junto a Atari anunció Alien Trilogy: Definitive Edition, una remasterización del shooter de 1996 que llegará en 2027 a PS5, PS4, Xbox Series X|S, Xbox One, Switch, Switch 2 y PC (Steam, Epic Games Store y GOG). Todavía no hay fecha exacta ni precio, pero ya se puede añadir a la lista de deseados.\n\nEl juego corre sobre el motor KEX de Nightdive e incluye modelos y sprites nuevos, cinemáticas reescaladas y una interfaz renovada. Se puede cambiar en cualquier momento entre los gráficos actualizados y los originales, y hay efectos opcionales de niebla y bloom. En PC tendrá tasa de fotogramas sin límite y más de 20 resoluciones.\n\nTambién trae mejoras de comodidad: un registro del progreso de cada misión, un sistema de guardado y carga además de las contraseñas de siempre, y una dificultad nueva para quienes el original les supo a poco. El contenido se mantiene: Ripley recorre la colonia de LV-426, la prisión y la nave abandonada a lo largo de 30 niveles, con rifle de pulso, smartgun, lanzallamas, detector de movimiento y tres jefes al final.\n\nDespués de Quake, Turok o Doom, la fórmula de Nightdive suele ser garantía. ¿Jugaste el original en PlayStation o en PC?",
-      "fuentes": [
-        {
-          "nombre": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc"
-        },
-        {
-          "nombre": "GamingOnLinux",
-          "url": "https://www.gamingonlinux.com/2026/12/alien-trilogy-definitive-edition-announced-by-atari-and-nightdive/"
-        },
-        {
-          "nombre": "Steam (página oficial)",
-          "url": "https://store.steampowered.com/app/5023310/Alien_Trilogy_Definitive_Edition/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-burn-nor-blaze-kuro-games-accion-cooperativa",
-      "fecha": "2026-12-06",
-      "titulo": "Los creadores de Wuthering Waves revelan Burn Nor Blaze, un juego de acción cooperativa",
-      "juego": "Wuthering Waves",
-      "etiqueta": "#BurnNorBlaze",
-      "imagen": "",
-      "contenido": "Kuro Games, el estudio chino detrás de Wuthering Waves y Punishing: Gray Raven, presentó Burn Nor Blaze, su primer juego de acción multijugador desarrollado de forma interna. Lo mostró con dos tráileres: uno de jugabilidad y otro conceptual que adelanta un poco de la historia.\n\nEn el juego controlamos a los Ignitus, personajes con habilidades y personalidades propias que reciben su poder de una deidad. El combate es totalmente en 3D, con combos, ataques de seguimiento rápidos y habilidades definitivas. La clave está en el trabajo en equipo: por ahora hay tres roles (Assault, Aegis y Support) y en el tráiler se ve cómo los jugadores agarran a los enemigos, cortan sus ataques, curan a los aliados y encadenan combos grupales contra jefes enormes, incluso en peleas aéreas. El mundo mezcla magia y maquinaria, con campos nevados, fábricas en ruinas y una ciudad principal.\n\nEso sí, falta mucho por saber. Kuro no ha anunciado plataformas, fecha de lanzamiento, modelo de negocio ni pruebas, y aclara que todo lo mostrado es material en desarrollo. Las novedades llegarán por los canales oficiales del juego.\n\nViniendo del equipo de Wuthering Waves, el combate promete. ¿Te interesa más un juego de acción cooperativa que otro gacha de mundo abierto?",
-      "fuentes": [
-        {
-          "nombre": "Gematsu",
-          "url": "https://gematsu.com/2026/12/kuro-games-announces-multiplayer-action-game-burn-nor-blaze"
-        },
-        {
-          "nombre": "Inven Global",
-          "url": "https://www.invenglobal.com/articles/29452/kuro-games-unveils-burn-nor-blaze-its-first-internally-developed-multiplayer-action-game"
-        },
-        {
-          "nombre": "Web oficial de Burn Nor Blaze",
-          "url": "https://burnnorblaze.kurogames.com/en/"
         }
       ]
     }
